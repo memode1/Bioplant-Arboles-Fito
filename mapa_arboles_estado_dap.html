@@ -1,0 +1,4127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_789e6eb2c9cc08948704998f9edb3dda {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_789e6eb2c9cc08948704998f9edb3dda" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_789e6eb2c9cc08948704998f9edb3dda = L.map(
+                "map_789e6eb2c9cc08948704998f9edb3dda",
+                {
+                    center: [10.338052098360656, -75.50787423631148],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 16,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_27164923b55c2e90de56e5cabe25f6ad = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_27164923b55c2e90de56e5cabe25f6ad.addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+            var circle_marker_12ed35b8951e92161f59ddb517dabb63 = L.circleMarker(
+                [10.337353333333333, -75.50819833333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0600000000000005, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_f626a4ebe1fb158b257a9c011050176a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_45ec9847d78f4423353f1ee19ced9e05 = $(`<div id="html_45ec9847d78f4423353f1ee19ced9e05" style="width: 100.0%; height: 100.0%;">codigo: 48<br>especie: indica<br>dap: 27<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_f626a4ebe1fb158b257a9c011050176a.setContent(html_45ec9847d78f4423353f1ee19ced9e05);
+            
+        
+
+        circle_marker_12ed35b8951e92161f59ddb517dabb63.bindPopup(popup_f626a4ebe1fb158b257a9c011050176a)
+        ;
+
+        
+    
+    
+            circle_marker_12ed35b8951e92161f59ddb517dabb63.bindTooltip(
+                `<div>
+                     48 | Presencia de planta hemiparasita | DAP: 27
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b6836fc3abd5b8966f3fa2a30daa4a85 = L.circleMarker(
+                [10.337331666666667, -75.5081],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.98, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_e1e5698a8ebbfddb77f01aa7a2ce5085 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1303581f388556f65e8836d1c99e5d27 = $(`<div id="html_1303581f388556f65e8836d1c99e5d27" style="width: 100.0%; height: 100.0%;">codigo: 47<br>especie: indica<br>dap: 21<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_e1e5698a8ebbfddb77f01aa7a2ce5085.setContent(html_1303581f388556f65e8836d1c99e5d27);
+            
+        
+
+        circle_marker_b6836fc3abd5b8966f3fa2a30daa4a85.bindPopup(popup_e1e5698a8ebbfddb77f01aa7a2ce5085)
+        ;
+
+        
+    
+    
+            circle_marker_b6836fc3abd5b8966f3fa2a30daa4a85.bindTooltip(
+                `<div>
+                     47 | Presencia de planta hemiparasita | DAP: 21
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7f460db79a2c9a644836c743aeb3a567 = L.circleMarker(
+                [10.337356666666668, -75.50786666666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.8, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_fef3db56431948487b5e80e9d54b4e42 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cf46563a2445e2b0725ec348913ad5ae = $(`<div id="html_cf46563a2445e2b0725ec348913ad5ae" style="width: 100.0%; height: 100.0%;">codigo: 43<br>especie: indica<br>dap: 20<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_fef3db56431948487b5e80e9d54b4e42.setContent(html_cf46563a2445e2b0725ec348913ad5ae);
+            
+        
+
+        circle_marker_7f460db79a2c9a644836c743aeb3a567.bindPopup(popup_fef3db56431948487b5e80e9d54b4e42)
+        ;
+
+        
+    
+    
+            circle_marker_7f460db79a2c9a644836c743aeb3a567.bindTooltip(
+                `<div>
+                     43 | Presencia de planta hemiparasita | DAP: 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7f757cd2e2dcba5790b1f68e8358e953 = L.circleMarker(
+                [10.337356666666668, -75.50787],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.9, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_69b8dca8b3aa13e28a35c4bbaa86b552 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a8869718868c7c5129f90a6877f95ec5 = $(`<div id="html_a8869718868c7c5129f90a6877f95ec5" style="width: 100.0%; height: 100.0%;">codigo: 44<br>especie: indica<br>dap: 15<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_69b8dca8b3aa13e28a35c4bbaa86b552.setContent(html_a8869718868c7c5129f90a6877f95ec5);
+            
+        
+
+        circle_marker_7f757cd2e2dcba5790b1f68e8358e953.bindPopup(popup_69b8dca8b3aa13e28a35c4bbaa86b552)
+        ;
+
+        
+    
+    
+            circle_marker_7f757cd2e2dcba5790b1f68e8358e953.bindTooltip(
+                `<div>
+                     44 | Presencia de planta hemiparasita | DAP: 15
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_86284dc71358ad33a0085bcf389c4058 = L.circleMarker(
+                [10.337321666666666, -75.50781166666667],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.9, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_ecd13564048af43e82a787317b210f9c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7305cdcb23726aba7292c16e6cde8e1a = $(`<div id="html_7305cdcb23726aba7292c16e6cde8e1a" style="width: 100.0%; height: 100.0%;">codigo: 42<br>especie: indica<br>dap: 15<br>estado: Seco 100%</div>`)[0];
+                popup_ecd13564048af43e82a787317b210f9c.setContent(html_7305cdcb23726aba7292c16e6cde8e1a);
+            
+        
+
+        circle_marker_86284dc71358ad33a0085bcf389c4058.bindPopup(popup_ecd13564048af43e82a787317b210f9c)
+        ;
+
+        
+    
+    
+            circle_marker_86284dc71358ad33a0085bcf389c4058.bindTooltip(
+                `<div>
+                     42 | Seco 100% | DAP: 15
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2d6ba84ce505683c368f537344b4ba2b = L.circleMarker(
+                [10.337343333333337, -75.50748833333334],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.88, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_34e1178bab2dc6b7030c31940b56e1a7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6f98a233226742ce322e15fb0c38609f = $(`<div id="html_6f98a233226742ce322e15fb0c38609f" style="width: 100.0%; height: 100.0%;">codigo: 33<br>especie: indica<br>dap: 26<br>estado: Seco 100%</div>`)[0];
+                popup_34e1178bab2dc6b7030c31940b56e1a7.setContent(html_6f98a233226742ce322e15fb0c38609f);
+            
+        
+
+        circle_marker_2d6ba84ce505683c368f537344b4ba2b.bindPopup(popup_34e1178bab2dc6b7030c31940b56e1a7)
+        ;
+
+        
+    
+    
+            circle_marker_2d6ba84ce505683c368f537344b4ba2b.bindTooltip(
+                `<div>
+                     33 | Seco 100% | DAP: 26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_34c36af2dd06a50ff2aa357b0255436e = L.circleMarker(
+                [10.337333333333332, -75.50745166666667],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.54, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_93f8630f74db822c69175e8c3a02f001 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_65f7ab3a8b7f1fc818e33c4ffdb8a8d6 = $(`<div id="html_65f7ab3a8b7f1fc818e33c4ffdb8a8d6" style="width: 100.0%; height: 100.0%;">codigo: 32<br>especie: indica<br>dap: 13<br>estado: Seco 100%</div>`)[0];
+                popup_93f8630f74db822c69175e8c3a02f001.setContent(html_65f7ab3a8b7f1fc818e33c4ffdb8a8d6);
+            
+        
+
+        circle_marker_34c36af2dd06a50ff2aa357b0255436e.bindPopup(popup_93f8630f74db822c69175e8c3a02f001)
+        ;
+
+        
+    
+    
+            circle_marker_34c36af2dd06a50ff2aa357b0255436e.bindTooltip(
+                `<div>
+                     32 | Seco 100% | DAP: 13
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a589e8418dc0de750b8caf859d5ad2e8 = L.circleMarker(
+                [10.337325, -75.50681666666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.08, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_25eb186e31e6bff59ae08350fc175844 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7896118a15dd4480332d3619396f26d5 = $(`<div id="html_7896118a15dd4480332d3619396f26d5" style="width: 100.0%; height: 100.0%;">codigo: 23<br>especie: indica<br>dap: 16<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_25eb186e31e6bff59ae08350fc175844.setContent(html_7896118a15dd4480332d3619396f26d5);
+            
+        
+
+        circle_marker_a589e8418dc0de750b8caf859d5ad2e8.bindPopup(popup_25eb186e31e6bff59ae08350fc175844)
+        ;
+
+        
+    
+    
+            circle_marker_a589e8418dc0de750b8caf859d5ad2e8.bindTooltip(
+                `<div>
+                     23 | Presencia de planta hemiparasita | DAP: 16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_297d125674aa11361bf5ce84952baa01 = L.circleMarker(
+                [10.337298333333331, -75.50607166666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.140000000000001, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_a2b3f7e62ce76646e4ce713e7f4c0217 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_04eda7dede7ef3177a5fdfef500496bb = $(`<div id="html_04eda7dede7ef3177a5fdfef500496bb" style="width: 100.0%; height: 100.0%;">codigo: 12<br>especie: indica<br>dap: 33<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_a2b3f7e62ce76646e4ce713e7f4c0217.setContent(html_04eda7dede7ef3177a5fdfef500496bb);
+            
+        
+
+        circle_marker_297d125674aa11361bf5ce84952baa01.bindPopup(popup_a2b3f7e62ce76646e4ce713e7f4c0217)
+        ;
+
+        
+    
+    
+            circle_marker_297d125674aa11361bf5ce84952baa01.bindTooltip(
+                `<div>
+                     12 | Presencia de planta hemiparasita | DAP: 33
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1b3d35264e4755a9d0bdf0bb66e5fd52 = L.circleMarker(
+                [10.337285, -75.50591333333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.64, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_edfc85e800d135b4c41c07fcf3df9f82 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_70f3a05c8c3798589b28c6678f956d53 = $(`<div id="html_70f3a05c8c3798589b28c6678f956d53" style="width: 100.0%; height: 100.0%;">codigo: 4<br>especie: indica<br>dap: 58<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_edfc85e800d135b4c41c07fcf3df9f82.setContent(html_70f3a05c8c3798589b28c6678f956d53);
+            
+        
+
+        circle_marker_1b3d35264e4755a9d0bdf0bb66e5fd52.bindPopup(popup_edfc85e800d135b4c41c07fcf3df9f82)
+        ;
+
+        
+    
+    
+            circle_marker_1b3d35264e4755a9d0bdf0bb66e5fd52.bindTooltip(
+                `<div>
+                     4 | Presencia de planta hemiparasita | DAP: 58
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_faaa3de3922ed7a9f4ffe867b2c1429b = L.circleMarker(
+                [10.33748, -75.505845],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.399999999999999, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_9b11402c21cddb4d570b91379784cef4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f20fc21dcbfeed08451640d6e6c3e04a = $(`<div id="html_f20fc21dcbfeed08451640d6e6c3e04a" style="width: 100.0%; height: 100.0%;">codigo: 137<br>especie: catappa<br>dap: 40<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_9b11402c21cddb4d570b91379784cef4.setContent(html_f20fc21dcbfeed08451640d6e6c3e04a);
+            
+        
+
+        circle_marker_faaa3de3922ed7a9f4ffe867b2c1429b.bindPopup(popup_9b11402c21cddb4d570b91379784cef4)
+        ;
+
+        
+    
+    
+            circle_marker_faaa3de3922ed7a9f4ffe867b2c1429b.bindTooltip(
+                `<div>
+                     137 | Presencia de planta hemiparasita | DAP: 40
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_10ba95467f29da9a042ed9c2798f4592 = L.circleMarker(
+                [10.337405, -75.50587833333334],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.86, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_39f95a89ae615d689f75903a2a13b618 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_89e1ed700a9d30e518bf15eae60e542d = $(`<div id="html_89e1ed700a9d30e518bf15eae60e542d" style="width: 100.0%; height: 100.0%;">codigo: 136<br>especie: Benjamina <br>dap: 37<br>estado: Seco 100%</div>`)[0];
+                popup_39f95a89ae615d689f75903a2a13b618.setContent(html_89e1ed700a9d30e518bf15eae60e542d);
+            
+        
+
+        circle_marker_10ba95467f29da9a042ed9c2798f4592.bindPopup(popup_39f95a89ae615d689f75903a2a13b618)
+        ;
+
+        
+    
+    
+            circle_marker_10ba95467f29da9a042ed9c2798f4592.bindTooltip(
+                `<div>
+                     136 | Seco 100% | DAP: 37
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2fee286a3e39d618b7c7f1b198054e8b = L.circleMarker(
+                [10.337423333333334, -75.50594],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.7199999999999998, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_3a2c2b31c913119c0d8e0a576efddc05 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e6164d5fa4952e11cd63cb656ff1f32e = $(`<div id="html_e6164d5fa4952e11cd63cb656ff1f32e" style="width: 100.0%; height: 100.0%;">codigo: 128<br>especie: indica<br>dap: 14<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_3a2c2b31c913119c0d8e0a576efddc05.setContent(html_e6164d5fa4952e11cd63cb656ff1f32e);
+            
+        
+
+        circle_marker_2fee286a3e39d618b7c7f1b198054e8b.bindPopup(popup_3a2c2b31c913119c0d8e0a576efddc05)
+        ;
+
+        
+    
+    
+            circle_marker_2fee286a3e39d618b7c7f1b198054e8b.bindTooltip(
+                `<div>
+                     128 | Presencia de planta hemiparasita | DAP: 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1b4f239bbc208c81cbcdaa4f4acf5f55 = L.circleMarker(
+                [10.337411666666666, -75.50591],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.4399999999999995, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_7b1f5560415bbd114ba9374ffbc1b042 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_aeebc5d19e8270cd232a37839373a2eb = $(`<div id="html_aeebc5d19e8270cd232a37839373a2eb" style="width: 100.0%; height: 100.0%;">codigo: 127<br>especie: indica<br>dap: 18<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_7b1f5560415bbd114ba9374ffbc1b042.setContent(html_aeebc5d19e8270cd232a37839373a2eb);
+            
+        
+
+        circle_marker_1b4f239bbc208c81cbcdaa4f4acf5f55.bindPopup(popup_7b1f5560415bbd114ba9374ffbc1b042)
+        ;
+
+        
+    
+    
+            circle_marker_1b4f239bbc208c81cbcdaa4f4acf5f55.bindTooltip(
+                `<div>
+                     127 | Presencia de planta hemiparasita | DAP: 18
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_57b7057686a7ef046567cfcc1dc833e0 = L.circleMarker(
+                [10.33736, -75.50597166666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.18, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_6e4296a992a8ded1d81087810c953f86 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ebd4b87f8d4fef62722f30aeefca076b = $(`<div id="html_ebd4b87f8d4fef62722f30aeefca076b" style="width: 100.0%; height: 100.0%;">codigo: 126<br>especie: indica<br>dap: 11<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_6e4296a992a8ded1d81087810c953f86.setContent(html_ebd4b87f8d4fef62722f30aeefca076b);
+            
+        
+
+        circle_marker_57b7057686a7ef046567cfcc1dc833e0.bindPopup(popup_6e4296a992a8ded1d81087810c953f86)
+        ;
+
+        
+    
+    
+            circle_marker_57b7057686a7ef046567cfcc1dc833e0.bindTooltip(
+                `<div>
+                     126 | Presencia de planta hemiparasita | DAP: 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f13171f59f7b4583f657057fa44d1661 = L.circleMarker(
+                [10.337413333333334, -75.50622],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.08, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_67d396bce42ad1c907830ea314df9e64 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ffe9d9d6da33d2bc9034428fdec19e9d = $(`<div id="html_ffe9d9d6da33d2bc9034428fdec19e9d" style="width: 100.0%; height: 100.0%;">codigo: 113<br>especie: indica<br>dap: 16<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_67d396bce42ad1c907830ea314df9e64.setContent(html_ffe9d9d6da33d2bc9034428fdec19e9d);
+            
+        
+
+        circle_marker_f13171f59f7b4583f657057fa44d1661.bindPopup(popup_67d396bce42ad1c907830ea314df9e64)
+        ;
+
+        
+    
+    
+            circle_marker_f13171f59f7b4583f657057fa44d1661.bindTooltip(
+                `<div>
+                     113 | Presencia de planta hemiparasita | DAP: 16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_215708e496513897e7c4908f8e73dfe6 = L.circleMarker(
+                [10.337413333333334, -75.50622],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.9, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_4c33c057e17817a361b062a372ce0025 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f9bf26a357002049b9c0b4a4722b7fc6 = $(`<div id="html_f9bf26a357002049b9c0b4a4722b7fc6" style="width: 100.0%; height: 100.0%;">codigo: 109<br>especie: indica<br>dap: 15<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_4c33c057e17817a361b062a372ce0025.setContent(html_f9bf26a357002049b9c0b4a4722b7fc6);
+            
+        
+
+        circle_marker_215708e496513897e7c4908f8e73dfe6.bindPopup(popup_4c33c057e17817a361b062a372ce0025)
+        ;
+
+        
+    
+    
+            circle_marker_215708e496513897e7c4908f8e73dfe6.bindTooltip(
+                `<div>
+                     109 | Presencia de planta hemiparasita | DAP: 15
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d9edb0f26b15cef9ce631e181844ee11 = L.circleMarker(
+                [10.337441666666669, -75.50644],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.18, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_290152a826b4b008f045ad3cef14c1c7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9515b3b8463a7479383cf6e7f3156d18 = $(`<div id="html_9515b3b8463a7479383cf6e7f3156d18" style="width: 100.0%; height: 100.0%;">codigo: 412<br>especie: indica<br>dap: 11<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_290152a826b4b008f045ad3cef14c1c7.setContent(html_9515b3b8463a7479383cf6e7f3156d18);
+            
+        
+
+        circle_marker_d9edb0f26b15cef9ce631e181844ee11.bindPopup(popup_290152a826b4b008f045ad3cef14c1c7)
+        ;
+
+        
+    
+    
+            circle_marker_d9edb0f26b15cef9ce631e181844ee11.bindTooltip(
+                `<div>
+                     412 | Presencia de planta hemiparasita | DAP: 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_86d31c6e39c498d5c25d319e1bd78f01 = L.circleMarker(
+                [10.33744, -75.50650833333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.36, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_818c48399b8114a4ce624c921a3df49b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_557c81b47703ee6fa05ad13c8900bceb = $(`<div id="html_557c81b47703ee6fa05ad13c8900bceb" style="width: 100.0%; height: 100.0%;">codigo: 108<br>especie: indica<br>dap: 12<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_818c48399b8114a4ce624c921a3df49b.setContent(html_557c81b47703ee6fa05ad13c8900bceb);
+            
+        
+
+        circle_marker_86d31c6e39c498d5c25d319e1bd78f01.bindPopup(popup_818c48399b8114a4ce624c921a3df49b)
+        ;
+
+        
+    
+    
+            circle_marker_86d31c6e39c498d5c25d319e1bd78f01.bindTooltip(
+                `<div>
+                     108 | Presencia de planta hemiparasita | DAP: 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f956f13276ec808b4f0c888de437402f = L.circleMarker(
+                [10.337453333333334, -75.50651666666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.5200000000000005, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_9ce4a0b24ea8497b7421c929bde243d4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_701c68aa622579fa6d1cb47988f1f726 = $(`<div id="html_701c68aa622579fa6d1cb47988f1f726" style="width: 100.0%; height: 100.0%;">codigo: 107<br>especie: catappa<br>dap: 24<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_9ce4a0b24ea8497b7421c929bde243d4.setContent(html_701c68aa622579fa6d1cb47988f1f726);
+            
+        
+
+        circle_marker_f956f13276ec808b4f0c888de437402f.bindPopup(popup_9ce4a0b24ea8497b7421c929bde243d4)
+        ;
+
+        
+    
+    
+            circle_marker_f956f13276ec808b4f0c888de437402f.bindTooltip(
+                `<div>
+                     107 | Presencia de planta hemiparasita | DAP: 24
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d298dfe21ebfd6907319fda93d54bab6 = L.circleMarker(
+                [10.337455, -75.506655],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.54, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_c36c676293bd01a1fc3a056a25aa355c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f0a1a0e46cc06ff09cd43eb2dad807c3 = $(`<div id="html_f0a1a0e46cc06ff09cd43eb2dad807c3" style="width: 100.0%; height: 100.0%;">codigo: 106-4<br>especie: indica<br>dap: 13<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_c36c676293bd01a1fc3a056a25aa355c.setContent(html_f0a1a0e46cc06ff09cd43eb2dad807c3);
+            
+        
+
+        circle_marker_d298dfe21ebfd6907319fda93d54bab6.bindPopup(popup_c36c676293bd01a1fc3a056a25aa355c)
+        ;
+
+        
+    
+    
+            circle_marker_d298dfe21ebfd6907319fda93d54bab6.bindTooltip(
+                `<div>
+                     106-4 | Presencia de planta hemiparasita | DAP: 13
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fd92a92e5f5143545ce88420ead18cd4 = L.circleMarker(
+                [10.33744, -75.50668333333333],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.0, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_87fe2bdc5bf02b3d559908c1c5b6f8f1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3a3b53be552de29d920a2d340e873d99 = $(`<div id="html_3a3b53be552de29d920a2d340e873d99" style="width: 100.0%; height: 100.0%;">codigo: 106-2<br>especie: indica<br>dap: 10<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_87fe2bdc5bf02b3d559908c1c5b6f8f1.setContent(html_3a3b53be552de29d920a2d340e873d99);
+            
+        
+
+        circle_marker_fd92a92e5f5143545ce88420ead18cd4.bindPopup(popup_87fe2bdc5bf02b3d559908c1c5b6f8f1)
+        ;
+
+        
+    
+    
+            circle_marker_fd92a92e5f5143545ce88420ead18cd4.bindTooltip(
+                `<div>
+                     106-2 | Presencia de planta hemiparasita | DAP: 10
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9e5b3d4077587729b2c60d75d58cadf0 = L.circleMarker(
+                [10.337505, -75.50690666666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0600000000000005, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_9bebdfd73812d99f6ef8c9cbc9f2cb5d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8cc2f70d00cb88c1d8f3367857427a55 = $(`<div id="html_8cc2f70d00cb88c1d8f3367857427a55" style="width: 100.0%; height: 100.0%;">codigo: 106<br>especie: catappa<br>dap: 27<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_9bebdfd73812d99f6ef8c9cbc9f2cb5d.setContent(html_8cc2f70d00cb88c1d8f3367857427a55);
+            
+        
+
+        circle_marker_9e5b3d4077587729b2c60d75d58cadf0.bindPopup(popup_9bebdfd73812d99f6ef8c9cbc9f2cb5d)
+        ;
+
+        
+    
+    
+            circle_marker_9e5b3d4077587729b2c60d75d58cadf0.bindTooltip(
+                `<div>
+                     106 | Presencia de planta hemiparasita | DAP: 27
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bdc9608301f989b44f68f3a93447f952 = L.circleMarker(
+                [10.337438333333331, -75.50704666666667],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.36, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_cca060f97a4d095f3034f287b700c17f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c8b1a22fbde733745176c91b8814ea5a = $(`<div id="html_c8b1a22fbde733745176c91b8814ea5a" style="width: 100.0%; height: 100.0%;">codigo: 104<br>especie: indica<br>dap: 12<br>estado: Seco 100%</div>`)[0];
+                popup_cca060f97a4d095f3034f287b700c17f.setContent(html_c8b1a22fbde733745176c91b8814ea5a);
+            
+        
+
+        circle_marker_bdc9608301f989b44f68f3a93447f952.bindPopup(popup_cca060f97a4d095f3034f287b700c17f)
+        ;
+
+        
+    
+    
+            circle_marker_bdc9608301f989b44f68f3a93447f952.bindTooltip(
+                `<div>
+                     104 | Seco 100% | DAP: 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_74e14ac1d95d1eec3e250b33132d5525 = L.circleMarker(
+                [10.337448333333333, -75.50705666666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.5200000000000005, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_c6dfab2b850b9f72a1692a20b59e604f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fe02203f2c6ab2566381c50ae35d11e0 = $(`<div id="html_fe02203f2c6ab2566381c50ae35d11e0" style="width: 100.0%; height: 100.0%;">codigo: 103<br>especie: indica<br>dap: 24<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_c6dfab2b850b9f72a1692a20b59e604f.setContent(html_fe02203f2c6ab2566381c50ae35d11e0);
+            
+        
+
+        circle_marker_74e14ac1d95d1eec3e250b33132d5525.bindPopup(popup_c6dfab2b850b9f72a1692a20b59e604f)
+        ;
+
+        
+    
+    
+            circle_marker_74e14ac1d95d1eec3e250b33132d5525.bindTooltip(
+                `<div>
+                     103 | Presencia de planta hemiparasita | DAP: 24
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4e21e328282dfe6a35e69e1fea20c80c = L.circleMarker(
+                [10.337441666666669, -75.5071766666666],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.88, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_66dcc6392fde16918402f3596e3abd7d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2e0cf4eef41dde187cc6e091ae3f44d0 = $(`<div id="html_2e0cf4eef41dde187cc6e091ae3f44d0" style="width: 100.0%; height: 100.0%;">codigo: 100<br>especie: catappa<br>dap: 26<br>estado: Seco 100%</div>`)[0];
+                popup_66dcc6392fde16918402f3596e3abd7d.setContent(html_2e0cf4eef41dde187cc6e091ae3f44d0);
+            
+        
+
+        circle_marker_4e21e328282dfe6a35e69e1fea20c80c.bindPopup(popup_66dcc6392fde16918402f3596e3abd7d)
+        ;
+
+        
+    
+    
+            circle_marker_4e21e328282dfe6a35e69e1fea20c80c.bindTooltip(
+                `<div>
+                     100 | Seco 100% | DAP: 26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b3744a5689d53b05385a807b2e8ea70a = L.circleMarker(
+                [10.337451666666668, -75.50728000000001],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.98, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_b7912f9ac2b32d2c8a48d7b9f5edd17c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6ee5cde24fa6e36043e8bb455d700457 = $(`<div id="html_6ee5cde24fa6e36043e8bb455d700457" style="width: 100.0%; height: 100.0%;">codigo: 98<br>especie: catappa<br>dap: 21<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_b7912f9ac2b32d2c8a48d7b9f5edd17c.setContent(html_6ee5cde24fa6e36043e8bb455d700457);
+            
+        
+
+        circle_marker_b3744a5689d53b05385a807b2e8ea70a.bindPopup(popup_b7912f9ac2b32d2c8a48d7b9f5edd17c)
+        ;
+
+        
+    
+    
+            circle_marker_b3744a5689d53b05385a807b2e8ea70a.bindTooltip(
+                `<div>
+                     98 | Presencia de planta hemiparasita | DAP: 21
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b1fa96a5e65b3722cf7468fa82f666f3 = L.circleMarker(
+                [10.337478333333332, -75.50736666666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.5200000000000005, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_c8529fa307a119adae3696605277179a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b117af5d69d59e0886efb6b504a4def3 = $(`<div id="html_b117af5d69d59e0886efb6b504a4def3" style="width: 100.0%; height: 100.0%;">codigo: 97<br>especie: catappa<br>dap: 24<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_c8529fa307a119adae3696605277179a.setContent(html_b117af5d69d59e0886efb6b504a4def3);
+            
+        
+
+        circle_marker_b1fa96a5e65b3722cf7468fa82f666f3.bindPopup(popup_c8529fa307a119adae3696605277179a)
+        ;
+
+        
+    
+    
+            circle_marker_b1fa96a5e65b3722cf7468fa82f666f3.bindTooltip(
+                `<div>
+                     97 | Presencia de planta hemiparasita | DAP: 24
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7e3d59e6800a33001b93796ec722aed1 = L.circleMarker(
+                [10.337466666666668, -75.50739166666668],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.92, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_de46c55db48d86d65e1317dee1fcdc54 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0c059c00182a6e21844d8bc9db944012 = $(`<div id="html_0c059c00182a6e21844d8bc9db944012" style="width: 100.0%; height: 100.0%;">codigo: 96<br>especie: catappa<br>dap: 54<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_de46c55db48d86d65e1317dee1fcdc54.setContent(html_0c059c00182a6e21844d8bc9db944012);
+            
+        
+
+        circle_marker_7e3d59e6800a33001b93796ec722aed1.bindPopup(popup_de46c55db48d86d65e1317dee1fcdc54)
+        ;
+
+        
+    
+    
+            circle_marker_7e3d59e6800a33001b93796ec722aed1.bindTooltip(
+                `<div>
+                     96 | Presencia de planta hemiparasita | DAP: 54
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_65cc3097ceb7b992b10b7cfa461fc063 = L.circleMarker(
+                [10.337446666666668, -75.50750833333333],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.24, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_710d4b33698d39d593c88414ea73c631 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_af44c7efa0ee0c47914c9ad5fc9555e6 = $(`<div id="html_af44c7efa0ee0c47914c9ad5fc9555e6" style="width: 100.0%; height: 100.0%;">codigo: 93<br>especie: indica<br>dap: 28<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_710d4b33698d39d593c88414ea73c631.setContent(html_af44c7efa0ee0c47914c9ad5fc9555e6);
+            
+        
+
+        circle_marker_65cc3097ceb7b992b10b7cfa461fc063.bindPopup(popup_710d4b33698d39d593c88414ea73c631)
+        ;
+
+        
+    
+    
+            circle_marker_65cc3097ceb7b992b10b7cfa461fc063.bindTooltip(
+                `<div>
+                     93 | Presencia de planta hemiparasita | DAP: 28
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fee6fc76ff1a287261b6eb4e0271ac45 = L.circleMarker(
+                [10.337443333333333, -75.50751333333332],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.08, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_b2188c4c4c1da4b7b9fc6a70216be910 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_21aa8ccbf8b9dd41296ed1dfad55e9f9 = $(`<div id="html_21aa8ccbf8b9dd41296ed1dfad55e9f9" style="width: 100.0%; height: 100.0%;">codigo: 92<br>especie: indica<br>dap: 16<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_b2188c4c4c1da4b7b9fc6a70216be910.setContent(html_21aa8ccbf8b9dd41296ed1dfad55e9f9);
+            
+        
+
+        circle_marker_fee6fc76ff1a287261b6eb4e0271ac45.bindPopup(popup_b2188c4c4c1da4b7b9fc6a70216be910)
+        ;
+
+        
+    
+    
+            circle_marker_fee6fc76ff1a287261b6eb4e0271ac45.bindTooltip(
+                `<div>
+                     92 | Presencia de planta hemiparasita | DAP: 16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bb87a890291d859c146f9d8d2e6eb33a = L.circleMarker(
+                [10.337433333333331, -75.50755000000001],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.7199999999999998, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_e7b7536d4f76240a04e97b99bf247a9b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_150dff6f6fe1b390917d50600d040e55 = $(`<div id="html_150dff6f6fe1b390917d50600d040e55" style="width: 100.0%; height: 100.0%;">codigo: 91<br>especie: indica<br>dap: 14<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_e7b7536d4f76240a04e97b99bf247a9b.setContent(html_150dff6f6fe1b390917d50600d040e55);
+            
+        
+
+        circle_marker_bb87a890291d859c146f9d8d2e6eb33a.bindPopup(popup_e7b7536d4f76240a04e97b99bf247a9b)
+        ;
+
+        
+    
+    
+            circle_marker_bb87a890291d859c146f9d8d2e6eb33a.bindTooltip(
+                `<div>
+                     91 | Presencia de planta hemiparasita | DAP: 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2efc343e6bdc4053c3e41aba73e89325 = L.circleMarker(
+                [10.337455, -75.50763166666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.5200000000000005, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_b787662b22f695a74db933ebdb6353d6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1cc3cbb96cef2fa4cc04f9522a1b78b3 = $(`<div id="html_1cc3cbb96cef2fa4cc04f9522a1b78b3" style="width: 100.0%; height: 100.0%;">codigo: 89<br>especie: indica<br>dap: 24<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_b787662b22f695a74db933ebdb6353d6.setContent(html_1cc3cbb96cef2fa4cc04f9522a1b78b3);
+            
+        
+
+        circle_marker_2efc343e6bdc4053c3e41aba73e89325.bindPopup(popup_b787662b22f695a74db933ebdb6353d6)
+        ;
+
+        
+    
+    
+            circle_marker_2efc343e6bdc4053c3e41aba73e89325.bindTooltip(
+                `<div>
+                     89 | Presencia de planta hemiparasita | DAP: 24
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cc3e0fe99aa4c851da2a34761fc05855 = L.circleMarker(
+                [10.337438333333331, -75.50768500000001],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.8, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_eb73fcef729197187e95192f2852c941 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1c8c8edf36fac126696602f3e7e070a5 = $(`<div id="html_1c8c8edf36fac126696602f3e7e070a5" style="width: 100.0%; height: 100.0%;">codigo: 88<br>especie: indica<br>dap: 20<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_eb73fcef729197187e95192f2852c941.setContent(html_1c8c8edf36fac126696602f3e7e070a5);
+            
+        
+
+        circle_marker_cc3e0fe99aa4c851da2a34761fc05855.bindPopup(popup_eb73fcef729197187e95192f2852c941)
+        ;
+
+        
+    
+    
+            circle_marker_cc3e0fe99aa4c851da2a34761fc05855.bindTooltip(
+                `<div>
+                     88 | Presencia de planta hemiparasita | DAP: 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2ed66ce6cb6c13cd6797d6e641c35ed6 = L.circleMarker(
+                [10.337436666666669, -75.50772166666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.36, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_ac691a551f42e5b946a192601c13e5b5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b0e509ac06c48c5ecdad1ab176efefc0 = $(`<div id="html_b0e509ac06c48c5ecdad1ab176efefc0" style="width: 100.0%; height: 100.0%;">codigo: 87-1<br>especie: indica<br>dap: 12<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_ac691a551f42e5b946a192601c13e5b5.setContent(html_b0e509ac06c48c5ecdad1ab176efefc0);
+            
+        
+
+        circle_marker_2ed66ce6cb6c13cd6797d6e641c35ed6.bindPopup(popup_ac691a551f42e5b946a192601c13e5b5)
+        ;
+
+        
+    
+    
+            circle_marker_2ed66ce6cb6c13cd6797d6e641c35ed6.bindTooltip(
+                `<div>
+                     87-1 | Presencia de planta hemiparasita | DAP: 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0cbabefcc8812dadb9eff90e666e97c0 = L.circleMarker(
+                [10.337433333333331, -75.50777666666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.4399999999999995, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_1062e26cfcc44870b2486a29fb9eefe3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9243c7d8156b92389960587a137a4c03 = $(`<div id="html_9243c7d8156b92389960587a137a4c03" style="width: 100.0%; height: 100.0%;">codigo: 87<br>especie: indica<br>dap: 18<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_1062e26cfcc44870b2486a29fb9eefe3.setContent(html_9243c7d8156b92389960587a137a4c03);
+            
+        
+
+        circle_marker_0cbabefcc8812dadb9eff90e666e97c0.bindPopup(popup_1062e26cfcc44870b2486a29fb9eefe3)
+        ;
+
+        
+    
+    
+            circle_marker_0cbabefcc8812dadb9eff90e666e97c0.bindTooltip(
+                `<div>
+                     87 | Presencia de planta hemiparasita | DAP: 18
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_50cf52f98ff2bf2189833a2aef9a2af7 = L.circleMarker(
+                [10.337465, -75.50784833333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.08, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_206e198564697caec906f74b71b2b354 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_77cfa9d50c46c3da3f6b3e27cd0c0e36 = $(`<div id="html_77cfa9d50c46c3da3f6b3e27cd0c0e36" style="width: 100.0%; height: 100.0%;">codigo: 85<br>especie: indica<br>dap: 16<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_206e198564697caec906f74b71b2b354.setContent(html_77cfa9d50c46c3da3f6b3e27cd0c0e36);
+            
+        
+
+        circle_marker_50cf52f98ff2bf2189833a2aef9a2af7.bindPopup(popup_206e198564697caec906f74b71b2b354)
+        ;
+
+        
+    
+    
+            circle_marker_50cf52f98ff2bf2189833a2aef9a2af7.bindTooltip(
+                `<div>
+                     85 | Presencia de planta hemiparasita | DAP: 16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e24ba8a68d3ea69177cd7e7834d2e2f6 = L.circleMarker(
+                [10.337455, -75.50793999999999],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.4399999999999995, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_ae61e2dfa2bc9de76dbb0a505b0b50b9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d99472061b77cd1e9a74fc11e44a33c7 = $(`<div id="html_d99472061b77cd1e9a74fc11e44a33c7" style="width: 100.0%; height: 100.0%;">codigo: 84<br>especie: indica<br>dap: 18<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_ae61e2dfa2bc9de76dbb0a505b0b50b9.setContent(html_d99472061b77cd1e9a74fc11e44a33c7);
+            
+        
+
+        circle_marker_e24ba8a68d3ea69177cd7e7834d2e2f6.bindPopup(popup_ae61e2dfa2bc9de76dbb0a505b0b50b9)
+        ;
+
+        
+    
+    
+            circle_marker_e24ba8a68d3ea69177cd7e7834d2e2f6.bindTooltip(
+                `<div>
+                     84 | Presencia de planta hemiparasita | DAP: 18
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_090d44b15616a262d3e20c880ed5db3b = L.circleMarker(
+                [10.33748, -75.50774166666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.5, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_83a32676bbe87170542c8644af6536b8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_204bdca9a8648b9a0a0a92e2797659fe = $(`<div id="html_204bdca9a8648b9a0a0a92e2797659fe" style="width: 100.0%; height: 100.0%;">codigo: 94<br>especie: indica<br>dap: 35<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_83a32676bbe87170542c8644af6536b8.setContent(html_204bdca9a8648b9a0a0a92e2797659fe);
+            
+        
+
+        circle_marker_090d44b15616a262d3e20c880ed5db3b.bindPopup(popup_83a32676bbe87170542c8644af6536b8)
+        ;
+
+        
+    
+    
+            circle_marker_090d44b15616a262d3e20c880ed5db3b.bindTooltip(
+                `<div>
+                     94 | Presencia de planta hemiparasita | DAP: 35
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_948e5d551c7e5502375de24b39233d36 = L.circleMarker(
+                [10.33744, -75.50797166666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.699999999999999, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_c03551b68b12296ab4a9922010c138e3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7a3873730046aef3e64571901635df8e = $(`<div id="html_7a3873730046aef3e64571901635df8e" style="width: 100.0%; height: 100.0%;">codigo: 83<br>especie: indica<br>dap: 25<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_c03551b68b12296ab4a9922010c138e3.setContent(html_7a3873730046aef3e64571901635df8e);
+            
+        
+
+        circle_marker_948e5d551c7e5502375de24b39233d36.bindPopup(popup_c03551b68b12296ab4a9922010c138e3)
+        ;
+
+        
+    
+    
+            circle_marker_948e5d551c7e5502375de24b39233d36.bindTooltip(
+                `<div>
+                     83 | Presencia de planta hemiparasita | DAP: 25
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e46be0052a73cc556a066295a613706e = L.circleMarker(
+                [10.33745, -75.5080616666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.32, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_816ce70b6a5d4685908b3f9c06737d99 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_47be4f82d422d51f0f1c2b5f56560ca8 = $(`<div id="html_47be4f82d422d51f0f1c2b5f56560ca8" style="width: 100.0%; height: 100.0%;">codigo: 81<br>especie: catappa<br>dap: 34<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_816ce70b6a5d4685908b3f9c06737d99.setContent(html_47be4f82d422d51f0f1c2b5f56560ca8);
+            
+        
+
+        circle_marker_e46be0052a73cc556a066295a613706e.bindPopup(popup_816ce70b6a5d4685908b3f9c06737d99)
+        ;
+
+        
+    
+    
+            circle_marker_e46be0052a73cc556a066295a613706e.bindTooltip(
+                `<div>
+                     81 | Presencia de planta hemiparasita | DAP: 34
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f68444ed280a9b50d6169ff8ac6300d1 = L.circleMarker(
+                [10.33745, -75.50815666666668],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.32, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_f9580942a8a604d5c9b428f4e2699616 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_060e9491af85b14a9a743f5da297d41e = $(`<div id="html_060e9491af85b14a9a743f5da297d41e" style="width: 100.0%; height: 100.0%;">codigo: 79<br>especie: catappa<br>dap: 34<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_f9580942a8a604d5c9b428f4e2699616.setContent(html_060e9491af85b14a9a743f5da297d41e);
+            
+        
+
+        circle_marker_f68444ed280a9b50d6169ff8ac6300d1.bindPopup(popup_f9580942a8a604d5c9b428f4e2699616)
+        ;
+
+        
+    
+    
+            circle_marker_f68444ed280a9b50d6169ff8ac6300d1.bindTooltip(
+                `<div>
+                     79 | Presencia de planta hemiparasita | DAP: 34
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7b5628fb151b6bcbeb4f39f7578ad059 = L.circleMarker(
+                [10.337438333333331, -75.50824666666668],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.5200000000000005, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_f6587b351f165e89c7d236235c0e3927 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7f4514572195b28fb915c9a443478382 = $(`<div id="html_7f4514572195b28fb915c9a443478382" style="width: 100.0%; height: 100.0%;">codigo: 77<br>especie: indica<br>dap: 24<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_f6587b351f165e89c7d236235c0e3927.setContent(html_7f4514572195b28fb915c9a443478382);
+            
+        
+
+        circle_marker_7b5628fb151b6bcbeb4f39f7578ad059.bindPopup(popup_f6587b351f165e89c7d236235c0e3927)
+        ;
+
+        
+    
+    
+            circle_marker_7b5628fb151b6bcbeb4f39f7578ad059.bindTooltip(
+                `<div>
+                     77 | Presencia de planta hemiparasita | DAP: 24
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_057f86c76cd61bdb7c58f06d9a960d16 = L.circleMarker(
+                [10.337453333333334, -75.50833666666668],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.26, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_0ed5a5061139b39bf54eb77194b4ad27 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f5b79b56fe10ce13fc326aa8603482fd = $(`<div id="html_f5b79b56fe10ce13fc326aa8603482fd" style="width: 100.0%; height: 100.0%;">codigo: 76<br>especie: indica<br>dap: 17<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_0ed5a5061139b39bf54eb77194b4ad27.setContent(html_f5b79b56fe10ce13fc326aa8603482fd);
+            
+        
+
+        circle_marker_057f86c76cd61bdb7c58f06d9a960d16.bindPopup(popup_0ed5a5061139b39bf54eb77194b4ad27)
+        ;
+
+        
+    
+    
+            circle_marker_057f86c76cd61bdb7c58f06d9a960d16.bindTooltip(
+                `<div>
+                     76 | Presencia de planta hemiparasita | DAP: 17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_98536dd3a9605158e3af763c1220254e = L.circleMarker(
+                [10.337441666666669, -75.50828833333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.7199999999999998, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_6232f0f30a1d7ad303da7be490b196e6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9312a00fea90f31f1a53ca00e98b69c9 = $(`<div id="html_9312a00fea90f31f1a53ca00e98b69c9" style="width: 100.0%; height: 100.0%;">codigo: 75<br>especie: indica<br>dap: 14<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_6232f0f30a1d7ad303da7be490b196e6.setContent(html_9312a00fea90f31f1a53ca00e98b69c9);
+            
+        
+
+        circle_marker_98536dd3a9605158e3af763c1220254e.bindPopup(popup_6232f0f30a1d7ad303da7be490b196e6)
+        ;
+
+        
+    
+    
+            circle_marker_98536dd3a9605158e3af763c1220254e.bindTooltip(
+                `<div>
+                     75 | Presencia de planta hemiparasita | DAP: 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4e8126c29174e8500368f9956ea22280 = L.circleMarker(
+                [10.337446666666668, -75.50837166666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.32, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_85776517d2d6894643ca07e139fcbc15 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f4392af112da1fd9c9a695185e85c0e6 = $(`<div id="html_f4392af112da1fd9c9a695185e85c0e6" style="width: 100.0%; height: 100.0%;">codigo: 74<br>especie: indica<br>dap: 34<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_85776517d2d6894643ca07e139fcbc15.setContent(html_f4392af112da1fd9c9a695185e85c0e6);
+            
+        
+
+        circle_marker_4e8126c29174e8500368f9956ea22280.bindPopup(popup_85776517d2d6894643ca07e139fcbc15)
+        ;
+
+        
+    
+    
+            circle_marker_4e8126c29174e8500368f9956ea22280.bindTooltip(
+                `<div>
+                     74 | Presencia de planta hemiparasita | DAP: 34
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_34cde865bb66976e93a57a68335af35a = L.circleMarker(
+                [10.33746, -75.50843333333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.62, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_38c3c81cd10e979aa7dd1f60fdcb3757 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f00880e6d3aa2cadc5252a0fa1f96c88 = $(`<div id="html_f00880e6d3aa2cadc5252a0fa1f96c88" style="width: 100.0%; height: 100.0%;">codigo: 73<br>especie: indica<br>dap: 19<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_38c3c81cd10e979aa7dd1f60fdcb3757.setContent(html_f00880e6d3aa2cadc5252a0fa1f96c88);
+            
+        
+
+        circle_marker_34cde865bb66976e93a57a68335af35a.bindPopup(popup_38c3c81cd10e979aa7dd1f60fdcb3757)
+        ;
+
+        
+    
+    
+            circle_marker_34cde865bb66976e93a57a68335af35a.bindTooltip(
+                `<div>
+                     73 | Presencia de planta hemiparasita | DAP: 19
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d7f738cba5fcc7bada4803c6191cd72e = L.circleMarker(
+                [10.337451666666668, -75.5084466666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.6, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_0d14d6aa2d8e749ff9557904dee5d8a3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_380ecb8d79c6861faa685d4f4d60644c = $(`<div id="html_380ecb8d79c6861faa685d4f4d60644c" style="width: 100.0%; height: 100.0%;">codigo: 72<br>especie: indica<br>dap: 30<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_0d14d6aa2d8e749ff9557904dee5d8a3.setContent(html_380ecb8d79c6861faa685d4f4d60644c);
+            
+        
+
+        circle_marker_d7f738cba5fcc7bada4803c6191cd72e.bindPopup(popup_0d14d6aa2d8e749ff9557904dee5d8a3)
+        ;
+
+        
+    
+    
+            circle_marker_d7f738cba5fcc7bada4803c6191cd72e.bindTooltip(
+                `<div>
+                     72 | Presencia de planta hemiparasita | DAP: 30
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_432169a8bb30166422c5bdd50a1b7249 = L.circleMarker(
+                [10.337453333333334, -75.50884833333333],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.399999999999999, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_e957c6805902c9cda7b1bbd9643f944c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e7180a09d3bcb5cbd54a182ea0ccca10 = $(`<div id="html_e7180a09d3bcb5cbd54a182ea0ccca10" style="width: 100.0%; height: 100.0%;">codigo: 68<br>especie: catappa<br>dap: 40<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_e957c6805902c9cda7b1bbd9643f944c.setContent(html_e7180a09d3bcb5cbd54a182ea0ccca10);
+            
+        
+
+        circle_marker_432169a8bb30166422c5bdd50a1b7249.bindPopup(popup_e957c6805902c9cda7b1bbd9643f944c)
+        ;
+
+        
+    
+    
+            circle_marker_432169a8bb30166422c5bdd50a1b7249.bindTooltip(
+                `<div>
+                     68 | Presencia de planta hemiparasita | DAP: 40
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_88523c70d815c0b58778f6cff8f6ce5d = L.circleMarker(
+                [10.337498333333334, -75.50947500000001],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.3, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_7e750230d0dff0c0c7188a6fde5661ba = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c36f5a198cb4f958969a272119f841be = $(`<div id="html_c36f5a198cb4f958969a272119f841be" style="width: 100.0%; height: 100.0%;">codigo: 67<br>especie: catappa<br>dap: 45<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_7e750230d0dff0c0c7188a6fde5661ba.setContent(html_c36f5a198cb4f958969a272119f841be);
+            
+        
+
+        circle_marker_88523c70d815c0b58778f6cff8f6ce5d.bindPopup(popup_7e750230d0dff0c0c7188a6fde5661ba)
+        ;
+
+        
+    
+    
+            circle_marker_88523c70d815c0b58778f6cff8f6ce5d.bindTooltip(
+                `<div>
+                     67 | Presencia de planta hemiparasita | DAP: 45
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8b27e6361fc9adf9183f316ad579f9a7 = L.circleMarker(
+                [10.337531666666669, -75.50784999999999],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.7199999999999998, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_138915f336c6b47cc253abc9b4620f01 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e47062f9ea8a2f7de817ca74ea38d3be = $(`<div id="html_e47062f9ea8a2f7de817ca74ea38d3be" style="width: 100.0%; height: 100.0%;">codigo: 530<br>especie: indica<br>dap: 14<br>estado: Seco 100%</div>`)[0];
+                popup_138915f336c6b47cc253abc9b4620f01.setContent(html_e47062f9ea8a2f7de817ca74ea38d3be);
+            
+        
+
+        circle_marker_8b27e6361fc9adf9183f316ad579f9a7.bindPopup(popup_138915f336c6b47cc253abc9b4620f01)
+        ;
+
+        
+    
+    
+            circle_marker_8b27e6361fc9adf9183f316ad579f9a7.bindTooltip(
+                `<div>
+                     530 | Seco 100% | DAP: 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d95dc2a5c06e259317bad394e8a53a5f = L.circleMarker(
+                [10.337625, -75.50761166666666],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.54, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_a83b99baf9d1d021930027db902afad9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0708d208bcd5858ea635f9aa0d4e1b7e = $(`<div id="html_0708d208bcd5858ea635f9aa0d4e1b7e" style="width: 100.0%; height: 100.0%;">codigo: 531<br>especie: indica<br>dap: 13<br>estado: Seco 100%</div>`)[0];
+                popup_a83b99baf9d1d021930027db902afad9.setContent(html_0708d208bcd5858ea635f9aa0d4e1b7e);
+            
+        
+
+        circle_marker_d95dc2a5c06e259317bad394e8a53a5f.bindPopup(popup_a83b99baf9d1d021930027db902afad9)
+        ;
+
+        
+    
+    
+            circle_marker_d95dc2a5c06e259317bad394e8a53a5f.bindTooltip(
+                `<div>
+                     531 | Seco 100% | DAP: 13
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_24ffd9d7aba3d44b8536e374439441a0 = L.circleMarker(
+                [10.337625, -75.50761166666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.18, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_78b00db741d17d8278a85dfead0fd150 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_935a4362a3788d114afee6982fcfa340 = $(`<div id="html_935a4362a3788d114afee6982fcfa340" style="width: 100.0%; height: 100.0%;">codigo: 114<br>especie: indica<br>dap: 11<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_78b00db741d17d8278a85dfead0fd150.setContent(html_935a4362a3788d114afee6982fcfa340);
+            
+        
+
+        circle_marker_24ffd9d7aba3d44b8536e374439441a0.bindPopup(popup_78b00db741d17d8278a85dfead0fd150)
+        ;
+
+        
+    
+    
+            circle_marker_24ffd9d7aba3d44b8536e374439441a0.bindTooltip(
+                `<div>
+                     114 | Presencia de planta hemiparasita | DAP: 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_03746c9a34cae89faf16aeac4099b554 = L.circleMarker(
+                [10.337648333333334, -75.50759500000001],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.7199999999999998, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_7d3b1c9d73315259a344818b4abbc56a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_844d3ae29a27b062a44aca042cdb0d01 = $(`<div id="html_844d3ae29a27b062a44aca042cdb0d01" style="width: 100.0%; height: 100.0%;">codigo: 532<br>especie: indica<br>dap: 14<br>estado: Seco 100%</div>`)[0];
+                popup_7d3b1c9d73315259a344818b4abbc56a.setContent(html_844d3ae29a27b062a44aca042cdb0d01);
+            
+        
+
+        circle_marker_03746c9a34cae89faf16aeac4099b554.bindPopup(popup_7d3b1c9d73315259a344818b4abbc56a)
+        ;
+
+        
+    
+    
+            circle_marker_03746c9a34cae89faf16aeac4099b554.bindTooltip(
+                `<div>
+                     532 | Seco 100% | DAP: 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8d47050a360c9cc7042e178a3b8c5046 = L.circleMarker(
+                [10.33767, -75.50760333333332],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.08, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_a04459c8731c1368420c561c22806232 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_51c9841be66307e1a8f5d889c5304163 = $(`<div id="html_51c9841be66307e1a8f5d889c5304163" style="width: 100.0%; height: 100.0%;">codigo: 533<br>especie: indica<br>dap: 16<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_a04459c8731c1368420c561c22806232.setContent(html_51c9841be66307e1a8f5d889c5304163);
+            
+        
+
+        circle_marker_8d47050a360c9cc7042e178a3b8c5046.bindPopup(popup_a04459c8731c1368420c561c22806232)
+        ;
+
+        
+    
+    
+            circle_marker_8d47050a360c9cc7042e178a3b8c5046.bindTooltip(
+                `<div>
+                     533 | Presencia de planta hemiparasita | DAP: 16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2923dd918c36543ab77e49c3bcb77d91 = L.circleMarker(
+                [10.338021666666666, -75.50773000000001],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.34, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_166929d9d9c072590ec457b3a734d16a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7f87ae31cd2d73c0828e91d810f45547 = $(`<div id="html_7f87ae31cd2d73c0828e91d810f45547" style="width: 100.0%; height: 100.0%;">codigo: 906<br>especie: indica<br>dap: 23<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_166929d9d9c072590ec457b3a734d16a.setContent(html_7f87ae31cd2d73c0828e91d810f45547);
+            
+        
+
+        circle_marker_2923dd918c36543ab77e49c3bcb77d91.bindPopup(popup_166929d9d9c072590ec457b3a734d16a)
+        ;
+
+        
+    
+    
+            circle_marker_2923dd918c36543ab77e49c3bcb77d91.bindTooltip(
+                `<div>
+                     906 | Presencia de planta hemiparasita | DAP: 23
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6acc2902e46ed748cba1d020782e9ddf = L.circleMarker(
+                [10.338098333333331, -75.50770666666668],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.4399999999999995, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_8d06fbc864c5b835e91c7bcdc718244e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_904fb3a1f8b2c63ee5ee28b2dbf4b43e = $(`<div id="html_904fb3a1f8b2c63ee5ee28b2dbf4b43e" style="width: 100.0%; height: 100.0%;">codigo: 907<br>especie: indica<br>dap: 18<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_8d06fbc864c5b835e91c7bcdc718244e.setContent(html_904fb3a1f8b2c63ee5ee28b2dbf4b43e);
+            
+        
+
+        circle_marker_6acc2902e46ed748cba1d020782e9ddf.bindPopup(popup_8d06fbc864c5b835e91c7bcdc718244e)
+        ;
+
+        
+    
+    
+            circle_marker_6acc2902e46ed748cba1d020782e9ddf.bindTooltip(
+                `<div>
+                     907 | Presencia de planta hemiparasita | DAP: 18
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f137bd815fd7da90fb9d7accc8b507c5 = L.circleMarker(
+                [10.338125, -75.50769833333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.120000000000001, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_f2cd2b300b9190c3bae1b474879f61d6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d719e5bda5cb5b15beab2919821331c2 = $(`<div id="html_d719e5bda5cb5b15beab2919821331c2" style="width: 100.0%; height: 100.0%;">codigo: 908<br>especie: indica<br>dap: 44<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_f2cd2b300b9190c3bae1b474879f61d6.setContent(html_d719e5bda5cb5b15beab2919821331c2);
+            
+        
+
+        circle_marker_f137bd815fd7da90fb9d7accc8b507c5.bindPopup(popup_f2cd2b300b9190c3bae1b474879f61d6)
+        ;
+
+        
+    
+    
+            circle_marker_f137bd815fd7da90fb9d7accc8b507c5.bindTooltip(
+                `<div>
+                     908 | Presencia de planta hemiparasita | DAP: 44
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e4d2f5d1cb16a47c7ef57a13d80ad013 = L.circleMarker(
+                [10.338205, -75.50774666666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.62, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_9f0fcde698dbf8018f0d5c934f96dffd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2479b3bcfe33b89142d4a935b55a7f64 = $(`<div id="html_2479b3bcfe33b89142d4a935b55a7f64" style="width: 100.0%; height: 100.0%;">codigo: 910<br>especie: indica<br>dap: 19<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_9f0fcde698dbf8018f0d5c934f96dffd.setContent(html_2479b3bcfe33b89142d4a935b55a7f64);
+            
+        
+
+        circle_marker_e4d2f5d1cb16a47c7ef57a13d80ad013.bindPopup(popup_9f0fcde698dbf8018f0d5c934f96dffd)
+        ;
+
+        
+    
+    
+            circle_marker_e4d2f5d1cb16a47c7ef57a13d80ad013.bindTooltip(
+                `<div>
+                     910 | Presencia de planta hemiparasita | DAP: 19
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a215849a7341602201d54476a9794f3f = L.circleMarker(
+                [10.33823, -75.50774166666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.8, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_6039d7cc906de4fd3f4ac314a8bbff45 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_21b0cab1505bdb70780e8fa9d84c0ce2 = $(`<div id="html_21b0cab1505bdb70780e8fa9d84c0ce2" style="width: 100.0%; height: 100.0%;">codigo: 911<br>especie: indica<br>dap: 20<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_6039d7cc906de4fd3f4ac314a8bbff45.setContent(html_21b0cab1505bdb70780e8fa9d84c0ce2);
+            
+        
+
+        circle_marker_a215849a7341602201d54476a9794f3f.bindPopup(popup_6039d7cc906de4fd3f4ac314a8bbff45)
+        ;
+
+        
+    
+    
+            circle_marker_a215849a7341602201d54476a9794f3f.bindTooltip(
+                `<div>
+                     911 | Presencia de planta hemiparasita | DAP: 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_beb5f893b594378145977172e4879715 = L.circleMarker(
+                [10.338258333333334, -75.50775],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.26, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_b5b4a73628f86dd0fd208bdb5f11b0aa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7e74449e5e43074d49005778218699c0 = $(`<div id="html_7e74449e5e43074d49005778218699c0" style="width: 100.0%; height: 100.0%;">codigo: 912<br>especie: indica<br>dap: 17<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_b5b4a73628f86dd0fd208bdb5f11b0aa.setContent(html_7e74449e5e43074d49005778218699c0);
+            
+        
+
+        circle_marker_beb5f893b594378145977172e4879715.bindPopup(popup_b5b4a73628f86dd0fd208bdb5f11b0aa)
+        ;
+
+        
+    
+    
+            circle_marker_beb5f893b594378145977172e4879715.bindTooltip(
+                `<div>
+                     912 | Presencia de planta hemiparasita | DAP: 17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e90dd5d14ecdca6b9d363ca28e18f687 = L.circleMarker(
+                [10.33833, -75.50777],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.699999999999999, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_f27f6715c187add58148dc62d228243f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f54102dd8f44ee2b07c47c5a245d8491 = $(`<div id="html_f54102dd8f44ee2b07c47c5a245d8491" style="width: 100.0%; height: 100.0%;">codigo: 913<br>especie: indica<br>dap: 25<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_f27f6715c187add58148dc62d228243f.setContent(html_f54102dd8f44ee2b07c47c5a245d8491);
+            
+        
+
+        circle_marker_e90dd5d14ecdca6b9d363ca28e18f687.bindPopup(popup_f27f6715c187add58148dc62d228243f)
+        ;
+
+        
+    
+    
+            circle_marker_e90dd5d14ecdca6b9d363ca28e18f687.bindTooltip(
+                `<div>
+                     913 | Presencia de planta hemiparasita | DAP: 25
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cbe861484e1abfee78b1db3b0df3d597 = L.circleMarker(
+                [10.338333333333331, -75.50776666666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.62, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_57dc00094343e7e80e473de7a6eaff3b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_65b0ea5bb2030fc14d7aad55a1d33d22 = $(`<div id="html_65b0ea5bb2030fc14d7aad55a1d33d22" style="width: 100.0%; height: 100.0%;">codigo: 914<br>especie: indica<br>dap: 19<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_57dc00094343e7e80e473de7a6eaff3b.setContent(html_65b0ea5bb2030fc14d7aad55a1d33d22);
+            
+        
+
+        circle_marker_cbe861484e1abfee78b1db3b0df3d597.bindPopup(popup_57dc00094343e7e80e473de7a6eaff3b)
+        ;
+
+        
+    
+    
+            circle_marker_cbe861484e1abfee78b1db3b0df3d597.bindTooltip(
+                `<div>
+                     914 | Presencia de planta hemiparasita | DAP: 19
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_07117d6cbac6492a127ee21481bd7e1b = L.circleMarker(
+                [10.338366666666667, -75.50779166666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.86, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_5289dce6a1a9aaa5542f341a70d0c894 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e14b4a4ebde4b305d83dd6313becc021 = $(`<div id="html_e14b4a4ebde4b305d83dd6313becc021" style="width: 100.0%; height: 100.0%;">codigo: 916<br>especie: indica<br>dap: 37<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_5289dce6a1a9aaa5542f341a70d0c894.setContent(html_e14b4a4ebde4b305d83dd6313becc021);
+            
+        
+
+        circle_marker_07117d6cbac6492a127ee21481bd7e1b.bindPopup(popup_5289dce6a1a9aaa5542f341a70d0c894)
+        ;
+
+        
+    
+    
+            circle_marker_07117d6cbac6492a127ee21481bd7e1b.bindTooltip(
+                `<div>
+                     916 | Presencia de planta hemiparasita | DAP: 37
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f2899f76b5ec11c42c0b6f4850e7bf72 = L.circleMarker(
+                [10.338376666666669, -75.507795],
+                {"bubblingMouseEvents": true, "color": "#fe0404", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fe0404", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.9, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_05811476f62f22416c0fc95a7f54f353 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_64a70dfdce79178ab33c3c230bc192ca = $(`<div id="html_64a70dfdce79178ab33c3c230bc192ca" style="width: 100.0%; height: 100.0%;">codigo: 915<br>especie: indica<br>dap: 15<br>estado: Seco 100% y volcado</div>`)[0];
+                popup_05811476f62f22416c0fc95a7f54f353.setContent(html_64a70dfdce79178ab33c3c230bc192ca);
+            
+        
+
+        circle_marker_f2899f76b5ec11c42c0b6f4850e7bf72.bindPopup(popup_05811476f62f22416c0fc95a7f54f353)
+        ;
+
+        
+    
+    
+            circle_marker_f2899f76b5ec11c42c0b6f4850e7bf72.bindTooltip(
+                `<div>
+                     915 | Seco 100% y volcado | DAP: 15
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_01e93d9555238d0bbe2fd0742d3f0647 = L.circleMarker(
+                [10.338401666666666, -75.50779000000001],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.26, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_1e542f6d275cb6ad53e6ae408eb78faf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c1eb3d3b5caece128e2a77e0840efe4f = $(`<div id="html_c1eb3d3b5caece128e2a77e0840efe4f" style="width: 100.0%; height: 100.0%;">codigo: 917<br>especie: indica<br>dap: 17<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_1e542f6d275cb6ad53e6ae408eb78faf.setContent(html_c1eb3d3b5caece128e2a77e0840efe4f);
+            
+        
+
+        circle_marker_01e93d9555238d0bbe2fd0742d3f0647.bindPopup(popup_1e542f6d275cb6ad53e6ae408eb78faf)
+        ;
+
+        
+    
+    
+            circle_marker_01e93d9555238d0bbe2fd0742d3f0647.bindTooltip(
+                `<div>
+                     917 | Presencia de planta hemiparasita | DAP: 17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_16badacb79676cb2b3512bcb0dc4bd25 = L.circleMarker(
+                [10.338406666666666, -75.50777666666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.6, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_3e9a316d4226c889d2ecbc2870e4fd8e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cd2a851261e5aeca09b4f9f14839abc1 = $(`<div id="html_cd2a851261e5aeca09b4f9f14839abc1" style="width: 100.0%; height: 100.0%;">codigo: 918<br>especie: indica<br>dap: 30<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_3e9a316d4226c889d2ecbc2870e4fd8e.setContent(html_cd2a851261e5aeca09b4f9f14839abc1);
+            
+        
+
+        circle_marker_16badacb79676cb2b3512bcb0dc4bd25.bindPopup(popup_3e9a316d4226c889d2ecbc2870e4fd8e)
+        ;
+
+        
+    
+    
+            circle_marker_16badacb79676cb2b3512bcb0dc4bd25.bindTooltip(
+                `<div>
+                     918 | Presencia de planta hemiparasita | DAP: 30
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_107340d2c1b8a36380aea9e010489898 = L.circleMarker(
+                [10.338445, -75.50783833333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.8, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_a0e811d5e9a3fecf5c60f33491e1ac9a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_907de149e2e710ff9fe1977f92273539 = $(`<div id="html_907de149e2e710ff9fe1977f92273539" style="width: 100.0%; height: 100.0%;">codigo: 919<br>especie: indica<br>dap: 20<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_a0e811d5e9a3fecf5c60f33491e1ac9a.setContent(html_907de149e2e710ff9fe1977f92273539);
+            
+        
+
+        circle_marker_107340d2c1b8a36380aea9e010489898.bindPopup(popup_a0e811d5e9a3fecf5c60f33491e1ac9a)
+        ;
+
+        
+    
+    
+            circle_marker_107340d2c1b8a36380aea9e010489898.bindTooltip(
+                `<div>
+                     919 | Presencia de planta hemiparasita | DAP: 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_86606a75757057ee7bb51eef772d9231 = L.circleMarker(
+                [10.338555, -75.50784833333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.6, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_1120841a1df2065489e01141ba6f7005 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dcb4a14794029ab793e7009c51f9c262 = $(`<div id="html_dcb4a14794029ab793e7009c51f9c262" style="width: 100.0%; height: 100.0%;">codigo: 922<br>especie: indica<br>dap: 30<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_1120841a1df2065489e01141ba6f7005.setContent(html_dcb4a14794029ab793e7009c51f9c262);
+            
+        
+
+        circle_marker_86606a75757057ee7bb51eef772d9231.bindPopup(popup_1120841a1df2065489e01141ba6f7005)
+        ;
+
+        
+    
+    
+            circle_marker_86606a75757057ee7bb51eef772d9231.bindTooltip(
+                `<div>
+                     922 | Presencia de planta hemiparasita | DAP: 30
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4e346c18ac39204f48ab7ce585bf2e44 = L.circleMarker(
+                [10.338918333333334, -75.50797166666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.699999999999999, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_df3b5673e27ce9aa862dbe4c5d6d4b4b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ba4db4eac876eb3de82acdc8ff480578 = $(`<div id="html_ba4db4eac876eb3de82acdc8ff480578" style="width: 100.0%; height: 100.0%;">codigo: 940<br>especie: indica<br>dap: 25<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_df3b5673e27ce9aa862dbe4c5d6d4b4b.setContent(html_ba4db4eac876eb3de82acdc8ff480578);
+            
+        
+
+        circle_marker_4e346c18ac39204f48ab7ce585bf2e44.bindPopup(popup_df3b5673e27ce9aa862dbe4c5d6d4b4b)
+        ;
+
+        
+    
+    
+            circle_marker_4e346c18ac39204f48ab7ce585bf2e44.bindTooltip(
+                `<div>
+                     940 | Presencia de planta hemiparasita | DAP: 25
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_02e0686b290722bf29e1d23a06a2f47f = L.circleMarker(
+                [10.339001, -75.50800666666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.34, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_00322a597509c547adacdd557c48deae = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ac82af109b244431b1865f1332d528a4 = $(`<div id="html_ac82af109b244431b1865f1332d528a4" style="width: 100.0%; height: 100.0%;">codigo: 944<br>especie: indica<br>dap: 23<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_00322a597509c547adacdd557c48deae.setContent(html_ac82af109b244431b1865f1332d528a4);
+            
+        
+
+        circle_marker_02e0686b290722bf29e1d23a06a2f47f.bindPopup(popup_00322a597509c547adacdd557c48deae)
+        ;
+
+        
+    
+    
+            circle_marker_02e0686b290722bf29e1d23a06a2f47f.bindTooltip(
+                `<div>
+                     944 | Presencia de planta hemiparasita | DAP: 23
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cc2dfb411154579afa0fb19b2fdab5ba = L.circleMarker(
+                [10.339338333333334, -75.50795833333333],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.24, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_4ae116a015ec007d0563e8f75ad24600 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_935557dea3a4d657a1faaf18ded4cdd6 = $(`<div id="html_935557dea3a4d657a1faaf18ded4cdd6" style="width: 100.0%; height: 100.0%;">codigo: 958<br>especie: indica<br>dap: 28<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_4ae116a015ec007d0563e8f75ad24600.setContent(html_935557dea3a4d657a1faaf18ded4cdd6);
+            
+        
+
+        circle_marker_cc2dfb411154579afa0fb19b2fdab5ba.bindPopup(popup_4ae116a015ec007d0563e8f75ad24600)
+        ;
+
+        
+    
+    
+            circle_marker_cc2dfb411154579afa0fb19b2fdab5ba.bindTooltip(
+                `<div>
+                     958 | Presencia de planta hemiparasita | DAP: 28
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_50be14978bbbf3b4166e430ef285cb59 = L.circleMarker(
+                [10.339771666666667, -75.50808883],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.88, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_71617d83acd50a7b5adfa52441f5e93a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_17fab8c57fd9b1617f3e1c8b161c7cb8 = $(`<div id="html_17fab8c57fd9b1617f3e1c8b161c7cb8" style="width: 100.0%; height: 100.0%;">codigo: 971<br>especie: indica<br>dap: 26<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_71617d83acd50a7b5adfa52441f5e93a.setContent(html_17fab8c57fd9b1617f3e1c8b161c7cb8);
+            
+        
+
+        circle_marker_50be14978bbbf3b4166e430ef285cb59.bindPopup(popup_71617d83acd50a7b5adfa52441f5e93a)
+        ;
+
+        
+    
+    
+            circle_marker_50be14978bbbf3b4166e430ef285cb59.bindTooltip(
+                `<div>
+                     971 | Presencia de planta hemiparasita | DAP: 26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_94ed2828dfc3380a631f62ec7a64a9c4 = L.circleMarker(
+                [10.340076666666668, -75.50822666666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.7199999999999998, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_05da77c741eb24b88de577ff400bf6c1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_141361db8b43fc58d3a607c42cdd0517 = $(`<div id="html_141361db8b43fc58d3a607c42cdd0517" style="width: 100.0%; height: 100.0%;">codigo: 879<br>especie: sebestena<br>dap: 14<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_05da77c741eb24b88de577ff400bf6c1.setContent(html_141361db8b43fc58d3a607c42cdd0517);
+            
+        
+
+        circle_marker_94ed2828dfc3380a631f62ec7a64a9c4.bindPopup(popup_05da77c741eb24b88de577ff400bf6c1)
+        ;
+
+        
+    
+    
+            circle_marker_94ed2828dfc3380a631f62ec7a64a9c4.bindTooltip(
+                `<div>
+                     879 | Presencia de planta hemiparasita | DAP: 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_df7070c002ce051c8403402fc5280316 = L.circleMarker(
+                [10.340111666666669, -75.50821],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.36, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_53067e67d7d66a7e69df48566c499658 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7ca480f85a2da66de4b0c939bf4ddb86 = $(`<div id="html_7ca480f85a2da66de4b0c939bf4ddb86" style="width: 100.0%; height: 100.0%;">codigo: 853<br>especie: sebestena<br>dap: 12<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_53067e67d7d66a7e69df48566c499658.setContent(html_7ca480f85a2da66de4b0c939bf4ddb86);
+            
+        
+
+        circle_marker_df7070c002ce051c8403402fc5280316.bindPopup(popup_53067e67d7d66a7e69df48566c499658)
+        ;
+
+        
+    
+    
+            circle_marker_df7070c002ce051c8403402fc5280316.bindTooltip(
+                `<div>
+                     853 | Presencia de planta hemiparasita | DAP: 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c9aba660f61fc1f1228b86409fa15753 = L.circleMarker(
+                [10.340523333333334, -75.50904833333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.32, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_466299270ed0368c339afeef1a04505e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b3c24dea74bf6b250adaff3648d6ace2 = $(`<div id="html_b3c24dea74bf6b250adaff3648d6ace2" style="width: 100.0%; height: 100.0%;">codigo: 872<br>especie: sepium<br>dap: 34<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_466299270ed0368c339afeef1a04505e.setContent(html_b3c24dea74bf6b250adaff3648d6ace2);
+            
+        
+
+        circle_marker_c9aba660f61fc1f1228b86409fa15753.bindPopup(popup_466299270ed0368c339afeef1a04505e)
+        ;
+
+        
+    
+    
+            circle_marker_c9aba660f61fc1f1228b86409fa15753.bindTooltip(
+                `<div>
+                     872 | Presencia de planta hemiparasita | DAP: 34
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0c56c46539587dbd2656fc5521467ad0 = L.circleMarker(
+                [10.339933333333333, -75.50928166666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.5200000000000005, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_ecdbcfbc5ccf4858de7ef1c5e07becbd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f4bffe5e8631062ce01dc1bfdd267319 = $(`<div id="html_f4bffe5e8631062ce01dc1bfdd267319" style="width: 100.0%; height: 100.0%;">codigo: 1377<br>especie: populnea<br>dap: 24<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_ecdbcfbc5ccf4858de7ef1c5e07becbd.setContent(html_f4bffe5e8631062ce01dc1bfdd267319);
+            
+        
+
+        circle_marker_0c56c46539587dbd2656fc5521467ad0.bindPopup(popup_ecdbcfbc5ccf4858de7ef1c5e07becbd)
+        ;
+
+        
+    
+    
+            circle_marker_0c56c46539587dbd2656fc5521467ad0.bindTooltip(
+                `<div>
+                     1377 | Presencia de planta hemiparasita | DAP: 24
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9ef0cf50e41f6fea17793dbd5e205147 = L.circleMarker(
+                [10.339758333333332, -75.50929500000001],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.120000000000001, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_a8dba6b56c6d95b0ffadeb231250f4a2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3f8bea54e3b556f9928bd0b34c4c1366 = $(`<div id="html_3f8bea54e3b556f9928bd0b34c4c1366" style="width: 100.0%; height: 100.0%;">codigo: 1343<br>especie: catappa<br>dap: 44<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_a8dba6b56c6d95b0ffadeb231250f4a2.setContent(html_3f8bea54e3b556f9928bd0b34c4c1366);
+            
+        
+
+        circle_marker_9ef0cf50e41f6fea17793dbd5e205147.bindPopup(popup_a8dba6b56c6d95b0ffadeb231250f4a2)
+        ;
+
+        
+    
+    
+            circle_marker_9ef0cf50e41f6fea17793dbd5e205147.bindTooltip(
+                `<div>
+                     1343 | Presencia de planta hemiparasita | DAP: 44
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aecd86967b05832ec186f366aa746d8c = L.circleMarker(
+                [10.339765, -75.509325],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.32, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_796b13f004b38edb373edafcc56069d4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4cc3d992893f836ae1ed9a299f9be14b = $(`<div id="html_4cc3d992893f836ae1ed9a299f9be14b" style="width: 100.0%; height: 100.0%;">codigo: 1344<br>especie: indica<br>dap: 34<br>estado: Presencia de plaga y enfermedad</div>`)[0];
+                popup_796b13f004b38edb373edafcc56069d4.setContent(html_4cc3d992893f836ae1ed9a299f9be14b);
+            
+        
+
+        circle_marker_aecd86967b05832ec186f366aa746d8c.bindPopup(popup_796b13f004b38edb373edafcc56069d4)
+        ;
+
+        
+    
+    
+            circle_marker_aecd86967b05832ec186f366aa746d8c.bindTooltip(
+                `<div>
+                     1344 | Presencia de plaga y enfermedad | DAP: 34
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b9366062b7acef942609e1bfc0e9f751 = L.circleMarker(
+                [10.339738333333337, -75.509316666666],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.88, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_aef56baf7f521a3b57a82a95d1862e1b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eb625a5f2ddd7b983976cf66c506eb2b = $(`<div id="html_eb625a5f2ddd7b983976cf66c506eb2b" style="width: 100.0%; height: 100.0%;">codigo: 1345<br>especie: indica<br>dap: 26<br>estado: Presencia de plaga y enfermedad</div>`)[0];
+                popup_aef56baf7f521a3b57a82a95d1862e1b.setContent(html_eb625a5f2ddd7b983976cf66c506eb2b);
+            
+        
+
+        circle_marker_b9366062b7acef942609e1bfc0e9f751.bindPopup(popup_aef56baf7f521a3b57a82a95d1862e1b)
+        ;
+
+        
+    
+    
+            circle_marker_b9366062b7acef942609e1bfc0e9f751.bindTooltip(
+                `<div>
+                     1345 | Presencia de plaga y enfermedad | DAP: 26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_df208e7f63f0cda0d1c517f6a43a0ee7 = L.circleMarker(
+                [10.339606666666668, -75.50933466666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.64, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_1aad85776059603f9cf6ee2483cdd789 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9decf6ac6c1ee01da2bef6eb519596bc = $(`<div id="html_9decf6ac6c1ee01da2bef6eb519596bc" style="width: 100.0%; height: 100.0%;">codigo: 1346<br>especie: catappa<br>dap: 58<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_1aad85776059603f9cf6ee2483cdd789.setContent(html_9decf6ac6c1ee01da2bef6eb519596bc);
+            
+        
+
+        circle_marker_df208e7f63f0cda0d1c517f6a43a0ee7.bindPopup(popup_1aad85776059603f9cf6ee2483cdd789)
+        ;
+
+        
+    
+    
+            circle_marker_df208e7f63f0cda0d1c517f6a43a0ee7.bindTooltip(
+                `<div>
+                     1346 | Presencia de planta hemiparasita | DAP: 58
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2d393156c994f405d94ec9c76c2b7a64 = L.circleMarker(
+                [10.339611666666666, -75.50941333333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.2, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_f0fee504253a03a9f3773b99f0ff0980 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ba3286987536dc9bc7ceafaf38c5cc15 = $(`<div id="html_ba3286987536dc9bc7ceafaf38c5cc15" style="width: 100.0%; height: 100.0%;">codigo: 1347<br>especie: catappa<br>dap: 50<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_f0fee504253a03a9f3773b99f0ff0980.setContent(html_ba3286987536dc9bc7ceafaf38c5cc15);
+            
+        
+
+        circle_marker_2d393156c994f405d94ec9c76c2b7a64.bindPopup(popup_f0fee504253a03a9f3773b99f0ff0980)
+        ;
+
+        
+    
+    
+            circle_marker_2d393156c994f405d94ec9c76c2b7a64.bindTooltip(
+                `<div>
+                     1347 | Presencia de planta hemiparasita | DAP: 50
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ff1e6fa7fced5a3412632d50226f4c14 = L.circleMarker(
+                [10.339623333333332, -75.50948],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.040000000000001, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_9e3a9d7d6dcb6e45269f458ceaf6c5a5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bef03ab9f824f7d50695d37a7664c9ab = $(`<div id="html_bef03ab9f824f7d50695d37a7664c9ab" style="width: 100.0%; height: 100.0%;">codigo: 1348<br>especie: catappa<br>dap: 38<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_9e3a9d7d6dcb6e45269f458ceaf6c5a5.setContent(html_bef03ab9f824f7d50695d37a7664c9ab);
+            
+        
+
+        circle_marker_ff1e6fa7fced5a3412632d50226f4c14.bindPopup(popup_9e3a9d7d6dcb6e45269f458ceaf6c5a5)
+        ;
+
+        
+    
+    
+            circle_marker_ff1e6fa7fced5a3412632d50226f4c14.bindTooltip(
+                `<div>
+                     1348 | Presencia de planta hemiparasita | DAP: 38
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_12f4813e4100af983250925efab5bc90 = L.circleMarker(
+                [10.339573333333334, -75.50951166666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.24, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_073eff379ffa1e1ea6b57f5a5462e6dd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f3076c04607bb52abc50de0fff8b3c0b = $(`<div id="html_f3076c04607bb52abc50de0fff8b3c0b" style="width: 100.0%; height: 100.0%;">codigo: 1350<br>especie: catappa<br>dap: 28<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_073eff379ffa1e1ea6b57f5a5462e6dd.setContent(html_f3076c04607bb52abc50de0fff8b3c0b);
+            
+        
+
+        circle_marker_12f4813e4100af983250925efab5bc90.bindPopup(popup_073eff379ffa1e1ea6b57f5a5462e6dd)
+        ;
+
+        
+    
+    
+            circle_marker_12f4813e4100af983250925efab5bc90.bindTooltip(
+                `<div>
+                     1350 | Presencia de planta hemiparasita | DAP: 28
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3f09ea88dbb1dd19a259f666c78ea4ca = L.circleMarker(
+                [10.339545, -75.50950833333333],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.16, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_f6316f7aeb6c92a5b92c3a044db537af = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_67ea4315f117185829b798ef8771a81e = $(`<div id="html_67ea4315f117185829b798ef8771a81e" style="width: 100.0%; height: 100.0%;">codigo: 1351<br>especie: catappa<br>dap: 22<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_f6316f7aeb6c92a5b92c3a044db537af.setContent(html_67ea4315f117185829b798ef8771a81e);
+            
+        
+
+        circle_marker_3f09ea88dbb1dd19a259f666c78ea4ca.bindPopup(popup_f6316f7aeb6c92a5b92c3a044db537af)
+        ;
+
+        
+    
+    
+            circle_marker_3f09ea88dbb1dd19a259f666c78ea4ca.bindTooltip(
+                `<div>
+                     1351 | Presencia de planta hemiparasita | DAP: 22
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cb0e8560c47e0d2a8e5654e7a409493e = L.circleMarker(
+                [10.33954333333333, -75.50954499999999],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.7199999999999998, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_02b732f4aa374ae3bdebe183c02ad3b4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2ae8d9c124da669846f4d15488814b63 = $(`<div id="html_2ae8d9c124da669846f4d15488814b63" style="width: 100.0%; height: 100.0%;">codigo: 1355<br>especie: catappa<br>dap: 14<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_02b732f4aa374ae3bdebe183c02ad3b4.setContent(html_2ae8d9c124da669846f4d15488814b63);
+            
+        
+
+        circle_marker_cb0e8560c47e0d2a8e5654e7a409493e.bindPopup(popup_02b732f4aa374ae3bdebe183c02ad3b4)
+        ;
+
+        
+    
+    
+            circle_marker_cb0e8560c47e0d2a8e5654e7a409493e.bindTooltip(
+                `<div>
+                     1355 | Presencia de planta hemiparasita | DAP: 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b2457bb300d9e0520d6ab2b1bfb95f8a = L.circleMarker(
+                [10.339498333333331, -75.50952666666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.88, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_d8130443e48cc242676b7c37029d687e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2c289f8c958f71ca03e5d257c05b0059 = $(`<div id="html_2c289f8c958f71ca03e5d257c05b0059" style="width: 100.0%; height: 100.0%;">codigo: 1353<br>especie: catappa<br>dap: 26<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_d8130443e48cc242676b7c37029d687e.setContent(html_2c289f8c958f71ca03e5d257c05b0059);
+            
+        
+
+        circle_marker_b2457bb300d9e0520d6ab2b1bfb95f8a.bindPopup(popup_d8130443e48cc242676b7c37029d687e)
+        ;
+
+        
+    
+    
+            circle_marker_b2457bb300d9e0520d6ab2b1bfb95f8a.bindTooltip(
+                `<div>
+                     1353 | Presencia de planta hemiparasita | DAP: 26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_be86b81c9199a7a9c83fb62ecebeda5a = L.circleMarker(
+                [10.339473333333332, -75.50955333333333],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.88, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_0b397abbdf1cec1ba61cad3e68740b8d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3feca9b1880bd628bbea6e6831f483ed = $(`<div id="html_3feca9b1880bd628bbea6e6831f483ed" style="width: 100.0%; height: 100.0%;">codigo: 1354<br>especie: catappa<br>dap: 26<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_0b397abbdf1cec1ba61cad3e68740b8d.setContent(html_3feca9b1880bd628bbea6e6831f483ed);
+            
+        
+
+        circle_marker_be86b81c9199a7a9c83fb62ecebeda5a.bindPopup(popup_0b397abbdf1cec1ba61cad3e68740b8d)
+        ;
+
+        
+    
+    
+            circle_marker_be86b81c9199a7a9c83fb62ecebeda5a.bindTooltip(
+                `<div>
+                     1354 | Presencia de planta hemiparasita | DAP: 26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9e6a6d4de6190822b7dd070d1070c88b = L.circleMarker(
+                [10.339563333333333, -75.50939833333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.219999999999999, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_b22f56a91bbf10f2d352f1bc9360ccfb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1d24876da9efb419be72eb3ab6314b5c = $(`<div id="html_1d24876da9efb419be72eb3ab6314b5c" style="width: 100.0%; height: 100.0%;">codigo: 1349<br>especie: catappa<br>dap: 39<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_b22f56a91bbf10f2d352f1bc9360ccfb.setContent(html_1d24876da9efb419be72eb3ab6314b5c);
+            
+        
+
+        circle_marker_9e6a6d4de6190822b7dd070d1070c88b.bindPopup(popup_b22f56a91bbf10f2d352f1bc9360ccfb)
+        ;
+
+        
+    
+    
+            circle_marker_9e6a6d4de6190822b7dd070d1070c88b.bindTooltip(
+                `<div>
+                     1349 | Presencia de planta hemiparasita | DAP: 39
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6fe250954d8c76e901478b88bec57eae = L.circleMarker(
+                [10.338598333333334, -75.50965166666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.16, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_b7478edc566907f1085115bbb6587d37 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_75f87766ffc395f0f278c1665e58e8a8 = $(`<div id="html_75f87766ffc395f0f278c1665e58e8a8" style="width: 100.0%; height: 100.0%;">codigo: 1357<br>especie: catappa<br>dap: 22<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_b7478edc566907f1085115bbb6587d37.setContent(html_75f87766ffc395f0f278c1665e58e8a8);
+            
+        
+
+        circle_marker_6fe250954d8c76e901478b88bec57eae.bindPopup(popup_b7478edc566907f1085115bbb6587d37)
+        ;
+
+        
+    
+    
+            circle_marker_6fe250954d8c76e901478b88bec57eae.bindTooltip(
+                `<div>
+                     1357 | Presencia de planta hemiparasita | DAP: 22
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_539f7dcd423b3101a8f388c725b3bc3a = L.circleMarker(
+                [10.338596666666666, -75.50963833333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.34, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_5408588022c74562e750fa254f913daf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_777595b34fe8587c9743c4c2eeff5124 = $(`<div id="html_777595b34fe8587c9743c4c2eeff5124" style="width: 100.0%; height: 100.0%;">codigo: 1350<br>especie: catappa<br>dap: 23<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_5408588022c74562e750fa254f913daf.setContent(html_777595b34fe8587c9743c4c2eeff5124);
+            
+        
+
+        circle_marker_539f7dcd423b3101a8f388c725b3bc3a.bindPopup(popup_5408588022c74562e750fa254f913daf)
+        ;
+
+        
+    
+    
+            circle_marker_539f7dcd423b3101a8f388c725b3bc3a.bindTooltip(
+                `<div>
+                     1350 | Presencia de planta hemiparasita | DAP: 23
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4776e5bc18cee546639603b04f0f1b70 = L.circleMarker(
+                [10.338538333333334, -75.50980833333332],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.2, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_70c284ef4c90999679b9bba948a85a39 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c701ac57e8a8c2d77b63ba6de4aa27b9 = $(`<div id="html_c701ac57e8a8c2d77b63ba6de4aa27b9" style="width: 100.0%; height: 100.0%;">codigo: 1359<br>especie: indica<br>dap: 50<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_70c284ef4c90999679b9bba948a85a39.setContent(html_c701ac57e8a8c2d77b63ba6de4aa27b9);
+            
+        
+
+        circle_marker_4776e5bc18cee546639603b04f0f1b70.bindPopup(popup_70c284ef4c90999679b9bba948a85a39)
+        ;
+
+        
+    
+    
+            circle_marker_4776e5bc18cee546639603b04f0f1b70.bindTooltip(
+                `<div>
+                     1359 | Presencia de planta hemiparasita | DAP: 50
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0e002b4ddb9b4c7f96c94d8afbdf2389 = L.circleMarker(
+                [10.338413333333332, -75.50984],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.8, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_b50b7f023d850604a3d98bd36db36298 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_85697a669a398f39509dd101f99814e2 = $(`<div id="html_85697a669a398f39509dd101f99814e2" style="width: 100.0%; height: 100.0%;">codigo: 1364<br>especie: catappa<br>dap: 20<br>estado: Seco 100%</div>`)[0];
+                popup_b50b7f023d850604a3d98bd36db36298.setContent(html_85697a669a398f39509dd101f99814e2);
+            
+        
+
+        circle_marker_0e002b4ddb9b4c7f96c94d8afbdf2389.bindPopup(popup_b50b7f023d850604a3d98bd36db36298)
+        ;
+
+        
+    
+    
+            circle_marker_0e002b4ddb9b4c7f96c94d8afbdf2389.bindTooltip(
+                `<div>
+                     1364 | Seco 100% | DAP: 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ab8685af7c3796ed36d3232d1122e7f6 = L.circleMarker(
+                [10.3383383333333, -75.50993333333332],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.5200000000000005, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_773bc91d11050f048b75a432b95e8ca4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b1fd050ce044117ee5709c35b7198a78 = $(`<div id="html_b1fd050ce044117ee5709c35b7198a78" style="width: 100.0%; height: 100.0%;">codigo: 1365<br>especie: catappa<br>dap: 24<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_773bc91d11050f048b75a432b95e8ca4.setContent(html_b1fd050ce044117ee5709c35b7198a78);
+            
+        
+
+        circle_marker_ab8685af7c3796ed36d3232d1122e7f6.bindPopup(popup_773bc91d11050f048b75a432b95e8ca4)
+        ;
+
+        
+    
+    
+            circle_marker_ab8685af7c3796ed36d3232d1122e7f6.bindTooltip(
+                `<div>
+                     1365 | Presencia de planta hemiparasita | DAP: 24
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dcb667018eb778861d14b8d5f9d9dc3b = L.circleMarker(
+                [10.338253333333334, -75.51040666666667],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.399999999999999, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_081678c5397a49cd0fded18620a996d3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8e139ad1b525dba955aafd5f1c2d7f6e = $(`<div id="html_8e139ad1b525dba955aafd5f1c2d7f6e" style="width: 100.0%; height: 100.0%;">codigo: P 32<br>especie: regia<br>dap: 40<br>estado: Seco 100%</div>`)[0];
+                popup_081678c5397a49cd0fded18620a996d3.setContent(html_8e139ad1b525dba955aafd5f1c2d7f6e);
+            
+        
+
+        circle_marker_dcb667018eb778861d14b8d5f9d9dc3b.bindPopup(popup_081678c5397a49cd0fded18620a996d3)
+        ;
+
+        
+    
+    
+            circle_marker_dcb667018eb778861d14b8d5f9d9dc3b.bindTooltip(
+                `<div>
+                     P 32 | Seco 100% | DAP: 40
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_69828af8bbd071e933791f4c1deb9475 = L.circleMarker(
+                [10.338208333333334, -75.51036833333333],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.3, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_759c01c7a4c815ae179f9fd61a7a2d06 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_505a1cb0c88237f705a3ead536029753 = $(`<div id="html_505a1cb0c88237f705a3ead536029753" style="width: 100.0%; height: 100.0%;">codigo: P33<br>especie: regia<br>dap: 45<br>estado: Seco 100%</div>`)[0];
+                popup_759c01c7a4c815ae179f9fd61a7a2d06.setContent(html_505a1cb0c88237f705a3ead536029753);
+            
+        
+
+        circle_marker_69828af8bbd071e933791f4c1deb9475.bindPopup(popup_759c01c7a4c815ae179f9fd61a7a2d06)
+        ;
+
+        
+    
+    
+            circle_marker_69828af8bbd071e933791f4c1deb9475.bindTooltip(
+                `<div>
+                     P33 | Seco 100% | DAP: 45
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4f8a10bb9f10e0ff649fe6c6f108bdcd = L.circleMarker(
+                [10.338185, -75.51036666666667],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.2, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_174952d8d96b4d05b9d1659904e40fec = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8b838a30ecfbb0d81059120cc1728a52 = $(`<div id="html_8b838a30ecfbb0d81059120cc1728a52" style="width: 100.0%; height: 100.0%;">codigo: P34<br>especie: regia<br>dap: 50<br>estado: Seco 100%</div>`)[0];
+                popup_174952d8d96b4d05b9d1659904e40fec.setContent(html_8b838a30ecfbb0d81059120cc1728a52);
+            
+        
+
+        circle_marker_4f8a10bb9f10e0ff649fe6c6f108bdcd.bindPopup(popup_174952d8d96b4d05b9d1659904e40fec)
+        ;
+
+        
+    
+    
+            circle_marker_4f8a10bb9f10e0ff649fe6c6f108bdcd.bindTooltip(
+                `<div>
+                     P34 | Seco 100% | DAP: 50
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3c3cfd1278286291272ca087b22b97ac = L.circleMarker(
+                [10.338171666666666, -75.51033333333334],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.2, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_79bd83ec8737f28c8f277a995254e093 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_650663c69bfb6558844659131dd73ced = $(`<div id="html_650663c69bfb6558844659131dd73ced" style="width: 100.0%; height: 100.0%;">codigo: P 35<br>especie: regia<br>dap: 50<br>estado: Seco 100%</div>`)[0];
+                popup_79bd83ec8737f28c8f277a995254e093.setContent(html_650663c69bfb6558844659131dd73ced);
+            
+        
+
+        circle_marker_3c3cfd1278286291272ca087b22b97ac.bindPopup(popup_79bd83ec8737f28c8f277a995254e093)
+        ;
+
+        
+    
+    
+            circle_marker_3c3cfd1278286291272ca087b22b97ac.bindTooltip(
+                `<div>
+                     P 35 | Seco 100% | DAP: 50
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6898c4a2046f75a2f1e077db1bcb7403 = L.circleMarker(
+                [10.337275, -75.51073],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.699999999999999, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_7b54eef68242a0e7c44d79b9d40e350e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7b4a5c82db65d8e72f40969341161d03 = $(`<div id="html_7b4a5c82db65d8e72f40969341161d03" style="width: 100.0%; height: 100.0%;">codigo: 317<br>especie: leucocephala<br>dap: 25<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_7b54eef68242a0e7c44d79b9d40e350e.setContent(html_7b4a5c82db65d8e72f40969341161d03);
+            
+        
+
+        circle_marker_6898c4a2046f75a2f1e077db1bcb7403.bindPopup(popup_7b54eef68242a0e7c44d79b9d40e350e)
+        ;
+
+        
+    
+    
+            circle_marker_6898c4a2046f75a2f1e077db1bcb7403.bindTooltip(
+                `<div>
+                     317 | Presencia de planta hemiparasita | DAP: 25
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6ac16046ccf4fa7aa756452f1acaf6d1 = L.circleMarker(
+                [10.337648333333334, -75.50746833333332],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.68, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_44f9a3ce7e1bf4fff08417b2bc09eaff = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4af3333286bcf53c86159ec3f3f06bcc = $(`<div id="html_4af3333286bcf53c86159ec3f3f06bcc" style="width: 100.0%; height: 100.0%;">codigo: 528<br>especie: indica<br>dap: 36<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_44f9a3ce7e1bf4fff08417b2bc09eaff.setContent(html_4af3333286bcf53c86159ec3f3f06bcc);
+            
+        
+
+        circle_marker_6ac16046ccf4fa7aa756452f1acaf6d1.bindPopup(popup_44f9a3ce7e1bf4fff08417b2bc09eaff)
+        ;
+
+        
+    
+    
+            circle_marker_6ac16046ccf4fa7aa756452f1acaf6d1.bindTooltip(
+                `<div>
+                     528 | Presencia de planta hemiparasita | DAP: 36
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c060c521588ad287b965ee9c58cb2d30 = L.circleMarker(
+                [10.337641666666666, -75.50736333333333],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.4399999999999995, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_c3d12edadccd4d264b0484fac1df1be7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_af7d14ab0aa24f9371774af263555a42 = $(`<div id="html_af7d14ab0aa24f9371774af263555a42" style="width: 100.0%; height: 100.0%;">codigo: 523<br>especie: leucocephala<br>dap: 18<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_c3d12edadccd4d264b0484fac1df1be7.setContent(html_af7d14ab0aa24f9371774af263555a42);
+            
+        
+
+        circle_marker_c060c521588ad287b965ee9c58cb2d30.bindPopup(popup_c3d12edadccd4d264b0484fac1df1be7)
+        ;
+
+        
+    
+    
+            circle_marker_c060c521588ad287b965ee9c58cb2d30.bindTooltip(
+                `<div>
+                     523 | Presencia de planta hemiparasita | DAP: 18
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_18dc703fa2869bfcd1249250327477fc = L.circleMarker(
+                [10.337621666666667, -75.50729166666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.16, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_68d4e1353e7cd330b4ab6a814ac9e42b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_186d68b1398dfd7ade607fefa1340649 = $(`<div id="html_186d68b1398dfd7ade607fefa1340649" style="width: 100.0%; height: 100.0%;">codigo: 520<br>especie: leucocephala<br>dap: 22<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_68d4e1353e7cd330b4ab6a814ac9e42b.setContent(html_186d68b1398dfd7ade607fefa1340649);
+            
+        
+
+        circle_marker_18dc703fa2869bfcd1249250327477fc.bindPopup(popup_68d4e1353e7cd330b4ab6a814ac9e42b)
+        ;
+
+        
+    
+    
+            circle_marker_18dc703fa2869bfcd1249250327477fc.bindTooltip(
+                `<div>
+                     520 | Presencia de planta hemiparasita | DAP: 22
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_787c953a83604616b6bd4f4118fc8978 = L.circleMarker(
+                [10.337653333333332, -75.50723833333333],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.26, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_50fc27fb50533196c5e71b408835bb6b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ea09d3f85ae3992195bccfdbc9cea3cf = $(`<div id="html_ea09d3f85ae3992195bccfdbc9cea3cf" style="width: 100.0%; height: 100.0%;">codigo: 515<br>especie: leucocephala<br>dap: 17<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_50fc27fb50533196c5e71b408835bb6b.setContent(html_ea09d3f85ae3992195bccfdbc9cea3cf);
+            
+        
+
+        circle_marker_787c953a83604616b6bd4f4118fc8978.bindPopup(popup_50fc27fb50533196c5e71b408835bb6b)
+        ;
+
+        
+    
+    
+            circle_marker_787c953a83604616b6bd4f4118fc8978.bindTooltip(
+                `<div>
+                     515 | Presencia de planta hemiparasita | DAP: 17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1a3f720d75740115be7cb9a0e0fb5681 = L.circleMarker(
+                [10.337745, -75.50746000000001],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.8, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_7e362c0c3dd16d03908eee9f545bf646 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1bdd520a0080f0fcebbc1c4ac7c5db6f = $(`<div id="html_1bdd520a0080f0fcebbc1c4ac7c5db6f" style="width: 100.0%; height: 100.0%;">codigo: 536<br>especie: indica<br>dap: 20<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_7e362c0c3dd16d03908eee9f545bf646.setContent(html_1bdd520a0080f0fcebbc1c4ac7c5db6f);
+            
+        
+
+        circle_marker_1a3f720d75740115be7cb9a0e0fb5681.bindPopup(popup_7e362c0c3dd16d03908eee9f545bf646)
+        ;
+
+        
+    
+    
+            circle_marker_1a3f720d75740115be7cb9a0e0fb5681.bindTooltip(
+                `<div>
+                     536 | Presencia de planta hemiparasita | DAP: 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_02b830c580fcad0f922e66ba47ac5530 = L.circleMarker(
+                [10.337871666666668, -75.50724166666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.24, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_b318e42512925ca8a50a965b010c4d4f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_73d0574ce4a9fd9287b4e1078968db80 = $(`<div id="html_73d0574ce4a9fd9287b4e1078968db80" style="width: 100.0%; height: 100.0%;">codigo: 539<br>especie: leucocephala<br>dap: 28<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_b318e42512925ca8a50a965b010c4d4f.setContent(html_73d0574ce4a9fd9287b4e1078968db80);
+            
+        
+
+        circle_marker_02b830c580fcad0f922e66ba47ac5530.bindPopup(popup_b318e42512925ca8a50a965b010c4d4f)
+        ;
+
+        
+    
+    
+            circle_marker_02b830c580fcad0f922e66ba47ac5530.bindTooltip(
+                `<div>
+                     539 | Presencia de planta hemiparasita | DAP: 28
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aff0e00dd08fbeb82305b5fde7541180 = L.circleMarker(
+                [10.33786166666667, -75.50721166666668],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0600000000000005, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_e3f2177bb9b4b367f4b3b6667e2965c0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0d747ab05bd286820e786022d73e1323 = $(`<div id="html_0d747ab05bd286820e786022d73e1323" style="width: 100.0%; height: 100.0%;">codigo: 538<br>especie: leucocephala<br>dap: 27<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_e3f2177bb9b4b367f4b3b6667e2965c0.setContent(html_0d747ab05bd286820e786022d73e1323);
+            
+        
+
+        circle_marker_aff0e00dd08fbeb82305b5fde7541180.bindPopup(popup_e3f2177bb9b4b367f4b3b6667e2965c0)
+        ;
+
+        
+    
+    
+            circle_marker_aff0e00dd08fbeb82305b5fde7541180.bindTooltip(
+                `<div>
+                     538 | Presencia de planta hemiparasita | DAP: 27
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_72f90d6c37b0855aed165d107f6047b9 = L.circleMarker(
+                [10.338068333333332, -75.50745],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.96, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_030f5ea520ee659ec82b2790b786c201 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_893c307b8f3aa5f20530055fe95dacf1 = $(`<div id="html_893c307b8f3aa5f20530055fe95dacf1" style="width: 100.0%; height: 100.0%;">codigo: 890<br>especie: leucocephala<br>dap: 32<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_030f5ea520ee659ec82b2790b786c201.setContent(html_893c307b8f3aa5f20530055fe95dacf1);
+            
+        
+
+        circle_marker_72f90d6c37b0855aed165d107f6047b9.bindPopup(popup_030f5ea520ee659ec82b2790b786c201)
+        ;
+
+        
+    
+    
+            circle_marker_72f90d6c37b0855aed165d107f6047b9.bindTooltip(
+                `<div>
+                     890 | Presencia de planta hemiparasita | DAP: 32
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aebfea87ac4f6b496122e9483acad2c7 = L.circleMarker(
+                [10.338091666666664, -75.50748333333333],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.16, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_db3122fa99c64671c833137fbbb23af1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_264e24a95df6bbdcbfd46b103c47243b = $(`<div id="html_264e24a95df6bbdcbfd46b103c47243b" style="width: 100.0%; height: 100.0%;">codigo: 891<br>especie: indica<br>dap: 22<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_db3122fa99c64671c833137fbbb23af1.setContent(html_264e24a95df6bbdcbfd46b103c47243b);
+            
+        
+
+        circle_marker_aebfea87ac4f6b496122e9483acad2c7.bindPopup(popup_db3122fa99c64671c833137fbbb23af1)
+        ;
+
+        
+    
+    
+            circle_marker_aebfea87ac4f6b496122e9483acad2c7.bindTooltip(
+                `<div>
+                     891 | Presencia de planta hemiparasita | DAP: 22
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_82717f86dcd396fb9113e6fb7408075e = L.circleMarker(
+                [10.338081666666666, -75.50750166666667],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.76, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_db596886c4820160ffeda96853a894f9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_70fa2a3afa86792f89583555edc0206a = $(`<div id="html_70fa2a3afa86792f89583555edc0206a" style="width: 100.0%; height: 100.0%;">codigo: 893<br>especie: indica<br>dap: 42<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_db596886c4820160ffeda96853a894f9.setContent(html_70fa2a3afa86792f89583555edc0206a);
+            
+        
+
+        circle_marker_82717f86dcd396fb9113e6fb7408075e.bindPopup(popup_db596886c4820160ffeda96853a894f9)
+        ;
+
+        
+    
+    
+            circle_marker_82717f86dcd396fb9113e6fb7408075e.bindTooltip(
+                `<div>
+                     893 | Presencia de planta hemiparasita | DAP: 42
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a30fc595e9da2e2e385cc829b1175af5 = L.circleMarker(
+                [10.338166666666666, -75.50744],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.6, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_91f2f2f41bee82a12dd8c09ac00d94b9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ca995d6010095cfb18ead1529a21eea1 = $(`<div id="html_ca995d6010095cfb18ead1529a21eea1" style="width: 100.0%; height: 100.0%;">codigo: 889<br>especie: leucocephala<br>dap: 30<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_91f2f2f41bee82a12dd8c09ac00d94b9.setContent(html_ca995d6010095cfb18ead1529a21eea1);
+            
+        
+
+        circle_marker_a30fc595e9da2e2e385cc829b1175af5.bindPopup(popup_91f2f2f41bee82a12dd8c09ac00d94b9)
+        ;
+
+        
+    
+    
+            circle_marker_a30fc595e9da2e2e385cc829b1175af5.bindTooltip(
+                `<div>
+                     889 | Presencia de planta hemiparasita | DAP: 30
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_433a4971e9bc2049f1fedf573e729779 = L.circleMarker(
+                [10.3382016666666, -75.5075016666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.68, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_5932f7b0b1214f51b299da39afa26ba5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a0b27395cf7d0283e51f9a23911310f8 = $(`<div id="html_a0b27395cf7d0283e51f9a23911310f8" style="width: 100.0%; height: 100.0%;">codigo: 885<br>especie: indica<br>dap: 36<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_5932f7b0b1214f51b299da39afa26ba5.setContent(html_a0b27395cf7d0283e51f9a23911310f8);
+            
+        
+
+        circle_marker_433a4971e9bc2049f1fedf573e729779.bindPopup(popup_5932f7b0b1214f51b299da39afa26ba5)
+        ;
+
+        
+    
+    
+            circle_marker_433a4971e9bc2049f1fedf573e729779.bindTooltip(
+                `<div>
+                     885 | Presencia de planta hemiparasita | DAP: 36
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8cfde4102587fd2fa3ed6b6f3da2f1c7 = L.circleMarker(
+                [10.338151666666668, -75.50759333333333],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.040000000000001, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_234152a3c2a89b993e60f59f2a75616d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d8aed321b128be84ba31d091e8120651 = $(`<div id="html_d8aed321b128be84ba31d091e8120651" style="width: 100.0%; height: 100.0%;">codigo: 886<br>especie: leucocephala<br>dap: 38<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_234152a3c2a89b993e60f59f2a75616d.setContent(html_d8aed321b128be84ba31d091e8120651);
+            
+        
+
+        circle_marker_8cfde4102587fd2fa3ed6b6f3da2f1c7.bindPopup(popup_234152a3c2a89b993e60f59f2a75616d)
+        ;
+
+        
+    
+    
+            circle_marker_8cfde4102587fd2fa3ed6b6f3da2f1c7.bindTooltip(
+                `<div>
+                     886 | Presencia de planta hemiparasita | DAP: 38
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f7b04b7c400e1a316e85469b62353840 = L.circleMarker(
+                [10.33818, -75.507615],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.24, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_c1801f79cb93429b1286fd93f4cff81e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d6091bb255a734321a2eed07e3ba6f0e = $(`<div id="html_d6091bb255a734321a2eed07e3ba6f0e" style="width: 100.0%; height: 100.0%;">codigo: 888<br>especie: indica<br>dap: 28<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_c1801f79cb93429b1286fd93f4cff81e.setContent(html_d6091bb255a734321a2eed07e3ba6f0e);
+            
+        
+
+        circle_marker_f7b04b7c400e1a316e85469b62353840.bindPopup(popup_c1801f79cb93429b1286fd93f4cff81e)
+        ;
+
+        
+    
+    
+            circle_marker_f7b04b7c400e1a316e85469b62353840.bindTooltip(
+                `<div>
+                     888 | Presencia de planta hemiparasita | DAP: 28
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e4ff9ad8d42e26583cc57fe4a375b887 = L.circleMarker(
+                [10.338225, -75.50768166666667],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.88, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_866bd1d2ef0a3ae0459df7c35b2ecf90 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_383db00dc8d96b227da9a39720e5a2b5 = $(`<div id="html_383db00dc8d96b227da9a39720e5a2b5" style="width: 100.0%; height: 100.0%;">codigo: 900<br>especie: leucocephala<br>dap: 26<br>estado: Seco 100%</div>`)[0];
+                popup_866bd1d2ef0a3ae0459df7c35b2ecf90.setContent(html_383db00dc8d96b227da9a39720e5a2b5);
+            
+        
+
+        circle_marker_e4ff9ad8d42e26583cc57fe4a375b887.bindPopup(popup_866bd1d2ef0a3ae0459df7c35b2ecf90)
+        ;
+
+        
+    
+    
+            circle_marker_e4ff9ad8d42e26583cc57fe4a375b887.bindTooltip(
+                `<div>
+                     900 | Seco 100% | DAP: 26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1014f3120a91f693daa7a0a056f31e1a = L.circleMarker(
+                [10.33824166666666, -75.50771],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.34, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_9dcb25bfc1c063f3e22fec908fee3f5e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8f1d255405b516d6be8083a58bd6c587 = $(`<div id="html_8f1d255405b516d6be8083a58bd6c587" style="width: 100.0%; height: 100.0%;">codigo: 901<br>especie: leucocephala<br>dap: 23<br>estado: Seco 100%</div>`)[0];
+                popup_9dcb25bfc1c063f3e22fec908fee3f5e.setContent(html_8f1d255405b516d6be8083a58bd6c587);
+            
+        
+
+        circle_marker_1014f3120a91f693daa7a0a056f31e1a.bindPopup(popup_9dcb25bfc1c063f3e22fec908fee3f5e)
+        ;
+
+        
+    
+    
+            circle_marker_1014f3120a91f693daa7a0a056f31e1a.bindTooltip(
+                `<div>
+                     901 | Seco 100% | DAP: 23
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4653a9633a8f27b84134297f1f34bc6a = L.circleMarker(
+                [10.338213333333334, -75.507695],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.08, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_3b82b12f16c561aa4c5f5e1244a1ba76 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_183bf29d48a982fe66da5c95a2588d4e = $(`<div id="html_183bf29d48a982fe66da5c95a2588d4e" style="width: 100.0%; height: 100.0%;">codigo: 902<br>especie: leucocephala<br>dap: 16<br>estado: Seco 100%</div>`)[0];
+                popup_3b82b12f16c561aa4c5f5e1244a1ba76.setContent(html_183bf29d48a982fe66da5c95a2588d4e);
+            
+        
+
+        circle_marker_4653a9633a8f27b84134297f1f34bc6a.bindPopup(popup_3b82b12f16c561aa4c5f5e1244a1ba76)
+        ;
+
+        
+    
+    
+            circle_marker_4653a9633a8f27b84134297f1f34bc6a.bindTooltip(
+                `<div>
+                     902 | Seco 100% | DAP: 16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8ba4b41a057678203651d740ff099e2b = L.circleMarker(
+                [10.338243333333333, -75.50772],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_fa92366bf5a608067902bd1ef82c01e7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2d01ddd3b75d8820c9ad61b1c468640d = $(`<div id="html_2d01ddd3b75d8820c9ad61b1c468640d" style="width: 100.0%; height: 100.0%;">codigo: 903<br>especie: indica<br>dap: 60<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_fa92366bf5a608067902bd1ef82c01e7.setContent(html_2d01ddd3b75d8820c9ad61b1c468640d);
+            
+        
+
+        circle_marker_8ba4b41a057678203651d740ff099e2b.bindPopup(popup_fa92366bf5a608067902bd1ef82c01e7)
+        ;
+
+        
+    
+    
+            circle_marker_8ba4b41a057678203651d740ff099e2b.bindTooltip(
+                `<div>
+                     903 | Presencia de planta hemiparasita | DAP: 60
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aa9ea6a8a21e23bdfe12c646f4a2f14b = L.circleMarker(
+                [10.337498333333334, -75.50604166666668],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.02, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_29cd09246f43d6d8df98f95bb8c6a535 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b7f6854dd47d8b527b5b37ad8e6b0182 = $(`<div id="html_b7f6854dd47d8b527b5b37ad8e6b0182" style="width: 100.0%; height: 100.0%;">codigo: 274<br>especie: catappa<br>dap: 49<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_29cd09246f43d6d8df98f95bb8c6a535.setContent(html_b7f6854dd47d8b527b5b37ad8e6b0182);
+            
+        
+
+        circle_marker_aa9ea6a8a21e23bdfe12c646f4a2f14b.bindPopup(popup_29cd09246f43d6d8df98f95bb8c6a535)
+        ;
+
+        
+    
+    
+            circle_marker_aa9ea6a8a21e23bdfe12c646f4a2f14b.bindTooltip(
+                `<div>
+                     274 | Presencia de planta hemiparasita | DAP: 49
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3165a52bc029ebcadfe0aed0c256acb1 = L.circleMarker(
+                [10.337475, -75.50576833333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_45255e897954c137057b6bd5d484f6ad = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_981b0fa03ce314e16c9cdde0c2fd254e = $(`<div id="html_981b0fa03ce314e16c9cdde0c2fd254e" style="width: 100.0%; height: 100.0%;">codigo: 260<br>especie: catappa<br>dap: 60<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_45255e897954c137057b6bd5d484f6ad.setContent(html_981b0fa03ce314e16c9cdde0c2fd254e);
+            
+        
+
+        circle_marker_3165a52bc029ebcadfe0aed0c256acb1.bindPopup(popup_45255e897954c137057b6bd5d484f6ad)
+        ;
+
+        
+    
+    
+            circle_marker_3165a52bc029ebcadfe0aed0c256acb1.bindTooltip(
+                `<div>
+                     260 | Presencia de planta hemiparasita | DAP: 60
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_84cae08c5c8458df15b6eb4431982db0 = L.circleMarker(
+                [10.337505, -75.50573666666666],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.120000000000001, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_22c268701f099071acc56a27e8072eca = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_63db5b9c1745c161af062ac4f6dd50d8 = $(`<div id="html_63db5b9c1745c161af062ac4f6dd50d8" style="width: 100.0%; height: 100.0%;">codigo: 259<br>especie: catappa<br>dap: 44<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_22c268701f099071acc56a27e8072eca.setContent(html_63db5b9c1745c161af062ac4f6dd50d8);
+            
+        
+
+        circle_marker_84cae08c5c8458df15b6eb4431982db0.bindPopup(popup_22c268701f099071acc56a27e8072eca)
+        ;
+
+        
+    
+    
+            circle_marker_84cae08c5c8458df15b6eb4431982db0.bindTooltip(
+                `<div>
+                     259 | Presencia de planta hemiparasita | DAP: 44
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1ef55bfb8e1b08198f32d56580baccd5 = L.circleMarker(
+                [10.337538333333333, -75.50556333333334],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.140000000000001, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_95e22e5527a04ffa8fb85f2108d59cb0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_807ca98971c2fddd01bf30243ea78bdc = $(`<div id="html_807ca98971c2fddd01bf30243ea78bdc" style="width: 100.0%; height: 100.0%;">codigo: 239<br>especie: catappa<br>dap: 33<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_95e22e5527a04ffa8fb85f2108d59cb0.setContent(html_807ca98971c2fddd01bf30243ea78bdc);
+            
+        
+
+        circle_marker_1ef55bfb8e1b08198f32d56580baccd5.bindPopup(popup_95e22e5527a04ffa8fb85f2108d59cb0)
+        ;
+
+        
+    
+    
+            circle_marker_1ef55bfb8e1b08198f32d56580baccd5.bindTooltip(
+                `<div>
+                     239 | Presencia de planta hemiparasita | DAP: 33
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8810145e5ab27df2a69b16f4b770594a = L.circleMarker(
+                [10.337483333333331, -75.5066266666668],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.699999999999999, "stroke": true, "weight": 1}
+            ).addTo(map_789e6eb2c9cc08948704998f9edb3dda);
+        
+    
+        var popup_c83022b36c560871f4643ce3c12d87c2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4e5558cf74fdf740c371775e5569e755 = $(`<div id="html_4e5558cf74fdf740c371775e5569e755" style="width: 100.0%; height: 100.0%;">codigo: 390<br>especie: leucocephala<br>dap: 25<br>estado: Presencia de planta hemiparasita</div>`)[0];
+                popup_c83022b36c560871f4643ce3c12d87c2.setContent(html_4e5558cf74fdf740c371775e5569e755);
+            
+        
+
+        circle_marker_8810145e5ab27df2a69b16f4b770594a.bindPopup(popup_c83022b36c560871f4643ce3c12d87c2)
+        ;
+
+        
+    
+    
+            circle_marker_8810145e5ab27df2a69b16f4b770594a.bindTooltip(
+                `<div>
+                     390 | Presencia de planta hemiparasita | DAP: 25
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
